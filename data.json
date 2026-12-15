@@ -1,5 +1,5 @@
 {
-  "datum": "14.12.2026 21:02",
+  "datum": "16.12.2026 00:51",
   "totalPlayers": 399,
   "data": [
     {
@@ -344,6 +344,23 @@
     },
     {
       "platz": 21,
+      "name": "Paul Hammer",
+      "url": "https://padel-austria.at/players/hammer-paul",
+      "punkte": 19700,
+      "apnZ": 5.61,
+      "apnT": "5,610",
+      "mZ": 566,
+      "mT": "566",
+      "effZ": 56.36,
+      "effT": "56,36%",
+      "seitZ": 1650585600000,
+      "seitT": "22.04.2022",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/3551/large_APU_Michael-Meindl_2024-04-26_0186.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 22,
       "name": "Manuel Leutschacher",
       "url": "https://padel-austria.at/players/leutschacher-manuel",
       "punkte": 19650,
@@ -360,24 +377,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 22,
-      "name": "Paul Hammer",
-      "url": "https://padel-austria.at/players/hammer-paul",
-      "punkte": 19400,
-      "apnZ": 5.58,
-      "apnT": "5,580",
-      "mZ": 563,
-      "mT": "563",
-      "effZ": 56.31,
-      "effT": "56,31%",
-      "seitZ": 1650585600000,
-      "seitT": "22.04.2022",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/3551/large_APU_Michael-Meindl_2024-04-26_0186.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 22,
+      "platz": 23,
       "name": "Boris Novak",
       "url": "https://padel-austria.at/players/novak-boris",
       "punkte": 19400,
@@ -431,13 +431,13 @@
       "platz": 26,
       "name": "Felix Pertl",
       "url": "https://padel-austria.at/players/pertl-felix",
-      "punkte": 18440,
-      "apnZ": 5.713,
-      "apnT": "5,713",
-      "mZ": 325,
-      "mT": "325",
-      "effZ": 60.92,
-      "effT": "60,92%",
+      "punkte": 18820,
+      "apnZ": 5.754,
+      "apnT": "5,754",
+      "mZ": 332,
+      "mT": "332",
+      "effZ": 60.84,
+      "effT": "60,84%",
       "seitZ": 1636243200000,
       "seitT": "07.11.2021",
       "seitV2": true,
@@ -718,6 +718,23 @@
     },
     {
       "platz": 43,
+      "name": "Marton Zörenyi",
+      "url": "https://padel-austria.at/players/zoerenyi-marton",
+      "punkte": 15770,
+      "apnZ": 5.309,
+      "apnT": "5,309",
+      "mZ": 232,
+      "mT": "232",
+      "effZ": 62.07,
+      "effT": "62,07%",
+      "seitZ": 1729555200000,
+      "seitT": "22.10.2024",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/13607/large_img_20260124_165635.jpg",
+      "flag": "https://flagcdn.com/w40/hu.png"
+    },
+    {
+      "platz": 44,
       "name": "Tobias Peer",
       "url": "https://padel-austria.at/players/peer-tobias",
       "punkte": 15700,
@@ -734,7 +751,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 44,
+      "platz": 45,
       "name": "Felix Schmölzer",
       "url": "https://padel-austria.at/players/schmoelzer-felix",
       "punkte": 15695,
@@ -751,7 +768,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 45,
+      "platz": 46,
       "name": "Constantin Bernecker",
       "url": "https://padel-austria.at/players/bernecker-constantin",
       "punkte": 15650,
@@ -768,7 +785,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 46,
+      "platz": 47,
       "name": "Danyil Yevdokimov",
       "url": "https://padel-austria.at/players/yevdokimov-danyil",
       "punkte": 15630,
@@ -785,7 +802,7 @@
       "flag": "https://flagcdn.com/w40/ua.png"
     },
     {
-      "platz": 47,
+      "platz": 48,
       "name": "Guillem Pujol Nualart",
       "url": "https://padel-austria.at/players/pujol-nualart-guillem",
       "punkte": 15600,
@@ -800,23 +817,6 @@
       "seitV2": true,
       "bild": "",
       "flag": "https://flagcdn.com/w40/es.png"
-    },
-    {
-      "platz": 48,
-      "name": "Marton Zörenyi",
-      "url": "https://padel-austria.at/players/zoerenyi-marton",
-      "punkte": 15570,
-      "apnZ": 5.059,
-      "apnT": "5,059",
-      "mZ": 225,
-      "mT": "225",
-      "effZ": 62.22,
-      "effT": "62,22%",
-      "seitZ": 1729555200000,
-      "seitT": "22.10.2024",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/13607/large_img_20260124_165635.jpg",
-      "flag": "https://flagcdn.com/w40/hu.png"
     },
     {
       "platz": 49,
@@ -1177,6 +1177,23 @@
     },
     {
       "platz": 70,
+      "name": "Felix Hampl",
+      "url": "https://padel-austria.at/players/hampl-felix",
+      "punkte": 13285,
+      "apnZ": 6.105,
+      "apnT": "6,105",
+      "mZ": 180,
+      "mT": "180",
+      "effZ": 69.44,
+      "effT": "69,44%",
+      "seitZ": 1697328000000,
+      "seitT": "15.10.2023",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/8542/large_bitmap.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 71,
       "name": "Thomas Steiner",
       "url": "https://padel-austria.at/players/steiner-thomas",
       "punkte": 13255,
@@ -1193,7 +1210,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 71,
+      "platz": 72,
       "name": "Aaron Jevschenak",
       "url": "https://padel-austria.at/players/jevschenak-aaron",
       "punkte": 13200,
@@ -1210,7 +1227,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 71,
+      "platz": 72,
       "name": "Markus Kohlhauser",
       "url": "https://padel-austria.at/players/kohlhauser-markus",
       "punkte": 13200,
@@ -1227,7 +1244,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 73,
+      "platz": 74,
       "name": "Hannes Zienitzer",
       "url": "https://padel-austria.at/players/zienitzer-hannes",
       "punkte": 13120,
@@ -1244,7 +1261,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 74,
+      "platz": 75,
       "name": "Thomas Andrä",
       "url": "https://padel-austria.at/players/andrae-thomas",
       "punkte": 13075,
@@ -1261,7 +1278,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 75,
+      "platz": 76,
       "name": "Max Krammer",
       "url": "https://padel-austria.at/players/krammer-max",
       "punkte": 13070,
@@ -1278,7 +1295,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 76,
+      "platz": 77,
       "name": "Max Groß",
       "url": "https://padel-austria.at/players/gross-max",
       "punkte": 13060,
@@ -1295,7 +1312,7 @@
       "flag": "https://flagcdn.com/w40/de.png"
     },
     {
-      "platz": 77,
+      "platz": 78,
       "name": "Patrick Mayer",
       "url": "https://padel-austria.at/players/mayer-patrick",
       "punkte": 13055,
@@ -1312,7 +1329,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 78,
+      "platz": 79,
       "name": "Markus Schiffauer",
       "url": "https://padel-austria.at/players/schiffauer-markus",
       "punkte": 13050,
@@ -1329,7 +1346,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 79,
+      "platz": 80,
       "name": "Klemens Jahrmann",
       "url": "https://padel-austria.at/players/jahrmann-klemens",
       "punkte": 12945,
@@ -1346,7 +1363,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 80,
+      "platz": 81,
+      "name": "Tobias Schmidt",
+      "url": "https://padel-austria.at/players/schmidt-tobias",
+      "punkte": 12905,
+      "apnZ": 5.452,
+      "apnT": "5,452",
+      "mZ": 416,
+      "mT": "416",
+      "effZ": 64.66,
+      "effT": "64,66%",
+      "seitZ": 1632614400000,
+      "seitT": "26.09.2021",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/2300/large_img_0197.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 82,
       "name": "Georg Hubich",
       "url": "https://padel-austria.at/players/hubich-georg",
       "punkte": 12900,
@@ -1363,7 +1397,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 81,
+      "platz": 83,
       "name": "Raphael Meier",
       "url": "https://padel-austria.at/players/meier-raphael",
       "punkte": 12880,
@@ -1380,7 +1414,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 82,
+      "platz": 84,
       "name": "Alex Joschtel",
       "url": "https://padel-austria.at/players/joschtel-alex",
       "punkte": 12830,
@@ -1397,7 +1431,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 83,
+      "platz": 85,
       "name": "Björn Lipski",
       "url": "https://padel-austria.at/players/lipski-bjoern",
       "punkte": 12750,
@@ -1414,7 +1448,7 @@
       "flag": "https://flagcdn.com/w40/de.png"
     },
     {
-      "platz": 84,
+      "platz": 86,
       "name": "Georg Rotter",
       "url": "https://padel-austria.at/players/rotter-georg",
       "punkte": 12725,
@@ -1431,7 +1465,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 85,
+      "platz": 87,
       "name": "Theo Zmugg",
       "url": "https://padel-austria.at/players/zmugg-theo",
       "punkte": 12555,
@@ -1448,7 +1482,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 86,
+      "platz": 88,
       "name": "Koray Aldemir",
       "url": "https://padel-austria.at/players/aldemir-koray",
       "punkte": 12480,
@@ -1465,24 +1499,7 @@
       "flag": "https://flagcdn.com/w40/de.png"
     },
     {
-      "platz": 87,
-      "name": "Hannes Purkarthofer",
-      "url": "https://padel-austria.at/players/purkarthofer-hannes",
-      "punkte": 12450,
-      "apnZ": 4.706,
-      "apnT": "4,706",
-      "mZ": 441,
-      "mT": "441",
-      "effZ": 53.06,
-      "effT": "53,06%",
-      "seitZ": 1594339200000,
-      "seitT": "10.07.2020",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/1343/large_8fdab80a-619b-431d-b787-d5fa3598b87d-09c5a549.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 87,
+      "platz": 89,
       "name": "Tino Stadlbauer",
       "url": "https://padel-austria.at/players/stadlbauer-tino",
       "punkte": 12450,
@@ -1500,6 +1517,23 @@
     },
     {
       "platz": 89,
+      "name": "Hannes Purkarthofer",
+      "url": "https://padel-austria.at/players/purkarthofer-hannes",
+      "punkte": 12450,
+      "apnZ": 4.706,
+      "apnT": "4,706",
+      "mZ": 441,
+      "mT": "441",
+      "effZ": 53.06,
+      "effT": "53,06%",
+      "seitZ": 1594339200000,
+      "seitT": "10.07.2020",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/1343/large_8fdab80a-619b-431d-b787-d5fa3598b87d-09c5a549.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 91,
       "name": "Noah Buchwald",
       "url": "https://padel-austria.at/players/buchwald-noah",
       "punkte": 12375,
@@ -1516,24 +1550,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 90,
-      "name": "Markus Zellinger",
-      "url": "https://padel-austria.at/players/zellinger-markus",
-      "punkte": 12300,
-      "apnZ": 4.971,
-      "apnT": "4,971",
-      "mZ": 107,
-      "mT": "107",
-      "effZ": 70.09,
-      "effT": "70,09%",
-      "seitZ": 1721952000000,
-      "seitT": "26.07.2024",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 91,
+      "platz": 92,
       "name": "Florian Unterpertinger",
       "url": "https://padel-austria.at/players/unterpertinger-florian",
       "punkte": 12100,
@@ -1551,6 +1568,23 @@
     },
     {
       "platz": 92,
+      "name": "Markus Zellinger",
+      "url": "https://padel-austria.at/players/zellinger-markus",
+      "punkte": 12100,
+      "apnZ": 4.971,
+      "apnT": "4,971",
+      "mZ": 107,
+      "mT": "107",
+      "effZ": 70.09,
+      "effT": "70,09%",
+      "seitZ": 1721952000000,
+      "seitT": "26.07.2024",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 94,
       "name": "Kevin Waldner",
       "url": "https://padel-austria.at/players/waldner-kevin",
       "punkte": 12000,
@@ -1567,24 +1601,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 93,
-      "name": "Felix Hampl",
-      "url": "https://padel-austria.at/players/hampl-felix",
-      "punkte": 11985,
-      "apnZ": 6.055,
-      "apnT": "6,055",
-      "mZ": 177,
-      "mT": "177",
-      "effZ": 69.49,
-      "effT": "69,49%",
-      "seitZ": 1697328000000,
-      "seitT": "15.10.2023",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/8542/large_bitmap.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 94,
+      "platz": 95,
       "name": "Sadra Atefi",
       "url": "https://padel-austria.at/players/atefi-sadra",
       "punkte": 11915,
@@ -1601,7 +1618,7 @@
       "flag": "https://flagcdn.com/w40/ir.png"
     },
     {
-      "platz": 95,
+      "platz": 96,
       "name": "Alexander Bilcik",
       "url": "https://padel-austria.at/players/bilcik-alexander",
       "punkte": 11815,
@@ -1618,24 +1635,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 96,
-      "name": "Tobias Schmidt",
-      "url": "https://padel-austria.at/players/schmidt-tobias",
-      "punkte": 11805,
-      "apnZ": 5.402,
-      "apnT": "5,402",
-      "mZ": 413,
-      "mT": "413",
-      "effZ": 64.89,
-      "effT": "64,89%",
-      "seitZ": 1632614400000,
-      "seitT": "26.09.2021",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/2300/large_img_0197.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 96,
+      "platz": 97,
       "name": "Michael Granzer",
       "url": "https://padel-austria.at/players/granzer-michael",
       "punkte": 11805,
@@ -1653,6 +1653,23 @@
     },
     {
       "platz": 98,
+      "name": "Oskar Darkov",
+      "url": "https://padel-austria.at/players/darkov-oskar",
+      "punkte": 11755,
+      "apnZ": 5.033,
+      "apnT": "5,033",
+      "mZ": 131,
+      "mT": "131",
+      "effZ": 63.36,
+      "effT": "63,36%",
+      "seitZ": 1774051200000,
+      "seitT": "21.03.2026",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/14954/large_img_8108-07a8f33b.jpg",
+      "flag": "https://flagcdn.com/w40/ua.png"
+    },
+    {
+      "platz": 99,
       "name": "Hubert Suppan",
       "url": "https://padel-austria.at/players/suppan-hubert",
       "punkte": 11745,
@@ -1669,7 +1686,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 99,
+      "platz": 100,
       "name": "Pedro Lamarca ventura",
       "url": "https://padel-austria.at/players/lamarca-ventura-pedro",
       "punkte": 11640,
@@ -1684,23 +1701,6 @@
       "seitV2": true,
       "bild": "https://padel-austria.at/uploads/player/image/1676/large_img_0755.jpg",
       "flag": "https://flagcdn.com/w40/es.png"
-    },
-    {
-      "platz": 100,
-      "name": "Oskar Darkov",
-      "url": "https://padel-austria.at/players/darkov-oskar",
-      "punkte": 11580,
-      "apnZ": 5.033,
-      "apnT": "5,033",
-      "mZ": 129,
-      "mT": "129",
-      "effZ": 63.57,
-      "effT": "63,57%",
-      "seitZ": 1774051200000,
-      "seitT": "21.03.2026",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/14954/large_img_8108-07a8f33b.jpg",
-      "flag": "https://flagcdn.com/w40/ua.png"
     },
     {
       "platz": 101,
@@ -1908,40 +1908,6 @@
     },
     {
       "platz": 113,
-      "name": "Martin Zlabinger",
-      "url": "https://padel-austria.at/players/zlabinger-martin",
-      "punkte": 11280,
-      "apnZ": 3.955,
-      "apnT": "3,955",
-      "mZ": 406,
-      "mT": "406",
-      "effZ": 55.91,
-      "effT": "55,91%",
-      "seitZ": 1679616000000,
-      "seitT": "24.03.2023",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/5914/large_img_5917-e0acdb14.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 114,
-      "name": "Josef Zeitlberger",
-      "url": "https://padel-austria.at/players/zeitlberger-josef",
-      "punkte": 11230,
-      "apnZ": 4.5,
-      "apnT": "4,500",
-      "mZ": 73,
-      "mT": "73",
-      "effZ": 67.12,
-      "effT": "67,12%",
-      "seitZ": 1760227200000,
-      "seitT": "12.10.2025",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/12711/large_img-20251102-wa0006.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 115,
       "name": "Peter Jahrmann",
       "url": "https://padel-austria.at/players/jahrmann-peter",
       "punkte": 11210,
@@ -1958,7 +1924,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 116,
+      "platz": 114,
       "name": "Andreas Hülmbauer",
       "url": "https://padel-austria.at/players/huelmbauer-andreas",
       "punkte": 11170,
@@ -1975,7 +1941,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 117,
+      "platz": 115,
+      "name": "Arthur Ott",
+      "url": "https://padel-austria.at/players/ott-arthur",
+      "punkte": 11125,
+      "apnZ": 4.837,
+      "apnT": "4,837",
+      "mZ": 305,
+      "mT": "305",
+      "effZ": 60.66,
+      "effT": "60,66%",
+      "seitZ": 1711670400000,
+      "seitT": "29.03.2024",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/9919/large_img_6530-dc6b1b3e.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 116,
       "name": "Bernd Angerer",
       "url": "https://padel-austria.at/players/angerer-bernd",
       "punkte": 11120,
@@ -1992,7 +1975,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 118,
+      "platz": 117,
       "name": "Jonas Pichlbauer",
       "url": "https://padel-austria.at/players/pichlbauer-jonas-a1f9e6d3-05b9-4e03-a95d-744647eba23c",
       "punkte": 11050,
@@ -2009,20 +1992,37 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 119,
-      "name": "Arthur Ott",
-      "url": "https://padel-austria.at/players/ott-arthur",
-      "punkte": 11025,
-      "apnZ": 4.667,
-      "apnT": "4,667",
-      "mZ": 298,
-      "mT": "298",
-      "effZ": 60.74,
-      "effT": "60,74%",
-      "seitZ": 1711670400000,
-      "seitT": "29.03.2024",
+      "platz": 118,
+      "name": "Martin Zlabinger",
+      "url": "https://padel-austria.at/players/zlabinger-martin",
+      "punkte": 11030,
+      "apnZ": 3.955,
+      "apnT": "3,955",
+      "mZ": 406,
+      "mT": "406",
+      "effZ": 55.91,
+      "effT": "55,91%",
+      "seitZ": 1679616000000,
+      "seitT": "24.03.2023",
       "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/9919/large_img_6530-dc6b1b3e.jpg",
+      "bild": "https://padel-austria.at/uploads/player/image/5914/large_img_5917-e0acdb14.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 119,
+      "name": "Josef Zeitlberger",
+      "url": "https://padel-austria.at/players/zeitlberger-josef",
+      "punkte": 10980,
+      "apnZ": 4.5,
+      "apnT": "4,500",
+      "mZ": 73,
+      "mT": "73",
+      "effZ": 67.12,
+      "effT": "67,12%",
+      "seitZ": 1760227200000,
+      "seitT": "12.10.2025",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/12711/large_img-20251102-wa0006.jpg",
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
@@ -2146,6 +2146,23 @@
     },
     {
       "platz": 127,
+      "name": "Moritz Lesjak",
+      "url": "https://padel-austria.at/players/lesjak-moritz",
+      "punkte": 10750,
+      "apnZ": 5.483,
+      "apnT": "5,483",
+      "mZ": 108,
+      "mT": "108",
+      "effZ": 76.85,
+      "effT": "76,85%",
+      "seitZ": 1687564800000,
+      "seitT": "24.06.2023",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 128,
       "name": "Julian Rainer",
       "url": "https://padel-austria.at/players/rainer-julian",
       "punkte": 10635,
@@ -2162,7 +2179,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 128,
+      "platz": 129,
       "name": "Elias Krappinger",
       "url": "https://padel-austria.at/players/krappinger-elias",
       "punkte": 10630,
@@ -2179,7 +2196,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 129,
+      "platz": 130,
       "name": "Simon Kienberger",
       "url": "https://padel-austria.at/players/kienberger-simon",
       "punkte": 10625,
@@ -2196,24 +2213,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 130,
-      "name": "Tim Skrabitz",
-      "url": "https://padel-austria.at/players/skrabitz-tim",
-      "punkte": 10580,
-      "apnZ": 4.837,
-      "apnT": "4,837",
-      "mZ": 339,
-      "mT": "339",
-      "effZ": 52.51,
-      "effT": "52,51%",
-      "seitZ": 1592611200000,
-      "seitT": "20.06.2020",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 130,
+      "platz": 131,
       "name": "Hansjörg Möst",
       "url": "https://padel-austria.at/players/moest-hansjoerg",
       "punkte": 10580,
@@ -2230,7 +2230,24 @@
       "flag": "https://flagcdn.com/w40/de.png"
     },
     {
-      "platz": 132,
+      "platz": 131,
+      "name": "Tim Skrabitz",
+      "url": "https://padel-austria.at/players/skrabitz-tim",
+      "punkte": 10580,
+      "apnZ": 4.837,
+      "apnT": "4,837",
+      "mZ": 339,
+      "mT": "339",
+      "effZ": 52.51,
+      "effT": "52,51%",
+      "seitZ": 1592611200000,
+      "seitT": "20.06.2020",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 133,
       "name": "Patrick Kriegl",
       "url": "https://padel-austria.at/players/kriegl-patrick",
       "punkte": 10505,
@@ -2247,7 +2264,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 133,
+      "platz": 134,
       "name": "Felix Wilhelm",
       "url": "https://padel-austria.at/players/wilhelm-felix",
       "punkte": 10490,
@@ -2264,41 +2281,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 134,
-      "name": "Moritz Lesjak",
-      "url": "https://padel-austria.at/players/lesjak-moritz",
-      "punkte": 10475,
-      "apnZ": 5.466,
-      "apnT": "5,466",
-      "mZ": 106,
-      "mT": "106",
-      "effZ": 77.36,
-      "effT": "77,36%",
-      "seitZ": 1687564800000,
-      "seitT": "24.06.2023",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 134,
-      "name": "Thomas Talos",
-      "url": "https://padel-austria.at/players/talos-thomas",
-      "punkte": 10475,
-      "apnZ": 4.234,
-      "apnT": "4,234",
-      "mZ": 293,
-      "mT": "293",
-      "effZ": 54.61,
-      "effT": "54,61%",
-      "seitZ": 1656201600000,
-      "seitT": "26.06.2022",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 134,
+      "platz": 135,
       "name": "Felix Nikolas Bauernfeind",
       "url": "https://padel-austria.at/players/bauernfeind-felix-nikolas",
       "punkte": 10475,
@@ -2310,6 +2293,23 @@
       "effT": "62,07%",
       "seitZ": 1734134400000,
       "seitT": "14.12.2024",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 135,
+      "name": "Thomas Talos",
+      "url": "https://padel-austria.at/players/talos-thomas",
+      "punkte": 10475,
+      "apnZ": 4.234,
+      "apnT": "4,234",
+      "mZ": 293,
+      "mT": "293",
+      "effZ": 54.61,
+      "effT": "54,61%",
+      "seitZ": 1656201600000,
+      "seitT": "26.06.2022",
       "seitV2": true,
       "bild": "",
       "flag": "https://flagcdn.com/w40/at.png"
@@ -2367,6 +2367,23 @@
     },
     {
       "platz": 140,
+      "name": "Manuel Zahrl",
+      "url": "https://padel-austria.at/players/zahrl-manuel",
+      "punkte": 10285,
+      "apnZ": 4.204,
+      "apnT": "4,204",
+      "mZ": 314,
+      "mT": "314",
+      "effZ": 54.46,
+      "effT": "54,46%",
+      "seitZ": 1641600000000,
+      "seitT": "08.01.2022",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/2870/large_13.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 141,
       "name": "Florian Bendlinger",
       "url": "https://padel-austria.at/players/bendlinger-florian",
       "punkte": 10270,
@@ -2380,23 +2397,6 @@
       "seitT": "05.05.2026",
       "seitV2": true,
       "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 141,
-      "name": "Manuel Zahrl",
-      "url": "https://padel-austria.at/players/zahrl-manuel",
-      "punkte": 10245,
-      "apnZ": 4.067,
-      "apnT": "4,067",
-      "mZ": 312,
-      "mT": "312",
-      "effZ": 54.49,
-      "effT": "54,49%",
-      "seitZ": 1641600000000,
-      "seitT": "08.01.2022",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/2870/large_13.jpg",
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
@@ -2520,6 +2520,23 @@
     },
     {
       "platz": 149,
+      "name": "Lucas Orduña Dejoz",
+      "url": "https://padel-austria.at/players/orduna-dejoz-lucas",
+      "punkte": 10050,
+      "apnZ": 6.679,
+      "apnT": "6,679",
+      "mZ": 14,
+      "mT": "14",
+      "effZ": 85.71,
+      "effT": "85,71%",
+      "seitZ": 1794009600000,
+      "seitT": "07.11.2026",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/es.png"
+    },
+    {
+      "platz": 150,
       "name": "Peter Heidinger",
       "url": "https://padel-austria.at/players/heidinger-peter",
       "punkte": 10010,
@@ -2536,7 +2553,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 150,
+      "platz": 151,
       "name": "Adrian Groth",
       "url": "https://padel-austria.at/players/groth-adrian",
       "punkte": 10000,
@@ -2553,24 +2570,7 @@
       "flag": "https://flagcdn.com/w40/de.png"
     },
     {
-      "platz": 151,
-      "name": "Peter Simbrunner",
-      "url": "https://padel-austria.at/players/simbrunner-peter",
-      "punkte": 9950,
-      "apnZ": 4.104,
-      "apnT": "4,104",
-      "mZ": 278,
-      "mT": "278",
-      "effZ": 58.27,
-      "effT": "58,27%",
-      "seitZ": 1653091200000,
-      "seitT": "21.05.2022",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 151,
+      "platz": 152,
       "name": "Alexander Scheriau",
       "url": "https://padel-austria.at/players/scheriau-alexander",
       "punkte": 9950,
@@ -2587,7 +2587,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 153,
+      "platz": 152,
+      "name": "Peter Simbrunner",
+      "url": "https://padel-austria.at/players/simbrunner-peter",
+      "punkte": 9950,
+      "apnZ": 4.104,
+      "apnT": "4,104",
+      "mZ": 278,
+      "mT": "278",
+      "effZ": 58.27,
+      "effT": "58,27%",
+      "seitZ": 1653091200000,
+      "seitT": "21.05.2022",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 154,
       "name": "Mika Kloesch",
       "url": "https://padel-austria.at/players/kloesch-mika",
       "punkte": 9920,
@@ -2604,7 +2621,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 154,
+      "platz": 155,
       "name": "Michael Gutschi",
       "url": "https://padel-austria.at/players/gutschi-michael",
       "punkte": 9875,
@@ -2621,7 +2638,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 155,
+      "platz": 156,
       "name": "Marc Kluft",
       "url": "https://padel-austria.at/players/kluft-marc",
       "punkte": 9870,
@@ -2638,7 +2655,7 @@
       "flag": "https://flagcdn.com/w40/nl.png"
     },
     {
-      "platz": 156,
+      "platz": 157,
       "name": "Anton Pleva",
       "url": "https://padel-austria.at/players/pleva-anton",
       "punkte": 9850,
@@ -2655,7 +2672,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 157,
+      "platz": 158,
       "name": "David Paar",
       "url": "https://padel-austria.at/players/paar-david",
       "punkte": 9800,
@@ -2672,7 +2689,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 158,
+      "platz": 159,
       "name": "Wolfgang Heitzmann",
       "url": "https://padel-austria.at/players/heitzmann-wolfgang",
       "punkte": 9790,
@@ -2689,7 +2706,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 158,
+      "platz": 159,
       "name": "Clemens Haid",
       "url": "https://padel-austria.at/players/haid-clemens",
       "punkte": 9790,
@@ -2706,7 +2723,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 160,
+      "platz": 161,
       "name": "Niklas Hofbauer",
       "url": "https://padel-austria.at/players/hofbauer-niklas",
       "punkte": 9770,
@@ -2723,7 +2740,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 161,
+      "platz": 162,
       "name": "Stefan Gassmann",
       "url": "https://padel-austria.at/players/gassmann-stefan",
       "punkte": 9765,
@@ -2740,7 +2757,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 162,
+      "platz": 163,
       "name": "Thomas Statzberger",
       "url": "https://padel-austria.at/players/statzberger-thomas",
       "punkte": 9760,
@@ -2757,7 +2774,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 163,
+      "platz": 164,
       "name": "Thomas Pfalzmann",
       "url": "https://padel-austria.at/players/pfalzmann-thomas",
       "punkte": 9750,
@@ -2774,7 +2791,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 163,
+      "platz": 164,
       "name": "Matthias Florian",
       "url": "https://padel-austria.at/players/florian-matthias",
       "punkte": 9750,
@@ -2791,7 +2808,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 165,
+      "platz": 166,
       "name": "Ulf Reischitz",
       "url": "https://padel-austria.at/players/reischitz-ulf",
       "punkte": 9730,
@@ -2808,7 +2825,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 166,
+      "platz": 167,
       "name": "Koray Turker",
       "url": "https://padel-austria.at/players/turker-koray",
       "punkte": 9705,
@@ -2825,7 +2842,7 @@
       "flag": "https://flagcdn.com/w40/au.png"
     },
     {
-      "platz": 167,
+      "platz": 168,
       "name": "Maximilian Mohn",
       "url": "https://padel-austria.at/players/mohn-maximilian",
       "punkte": 9700,
@@ -2842,7 +2859,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 168,
+      "platz": 169,
       "name": "Sandro Denk",
       "url": "https://padel-austria.at/players/denk-sandro",
       "punkte": 9685,
@@ -2859,7 +2876,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 169,
+      "platz": 170,
       "name": "Maximilian Gfrerer",
       "url": "https://padel-austria.at/players/gfrerer-maximilian",
       "punkte": 9640,
@@ -2876,7 +2893,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 170,
+      "platz": 171,
       "name": "Illia Churkin",
       "url": "https://padel-austria.at/players/churkin-illia",
       "punkte": 9600,
@@ -2893,7 +2910,7 @@
       "flag": "https://flagcdn.com/w40/ua.png"
     },
     {
-      "platz": 170,
+      "platz": 171,
       "name": "Dominik Eder",
       "url": "https://padel-austria.at/players/eder-dominik",
       "punkte": 9600,
@@ -2910,7 +2927,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 172,
+      "platz": 173,
+      "name": "Branko Majic",
+      "url": "https://padel-austria.at/players/majic-branko",
+      "punkte": 9590,
+      "apnZ": 3.78,
+      "apnT": "3,780",
+      "mZ": 146,
+      "mT": "146",
+      "effZ": 60.96,
+      "effT": "60,96%",
+      "seitZ": 1731369600000,
+      "seitT": "12.11.2024",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/hr.png"
+    },
+    {
+      "platz": 174,
       "name": "Lukas Jedlicka",
       "url": "https://padel-austria.at/players/jedlicka-lukas",
       "punkte": 9580,
@@ -2927,7 +2961,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 173,
+      "platz": 175,
       "name": "Christoph Zimmer",
       "url": "https://padel-austria.at/players/zimmer-christoph-0d159da1-9475-4f20-8d81-023bbe4e73ff",
       "punkte": 9575,
@@ -2944,7 +2978,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 174,
+      "platz": 176,
       "name": "Santiago Tapia",
       "url": "https://padel-austria.at/players/tapia-santiago",
       "punkte": 9570,
@@ -2961,24 +2995,7 @@
       "flag": "https://flagcdn.com/w40/ec.png"
     },
     {
-      "platz": 175,
-      "name": "Branko Majic",
-      "url": "https://padel-austria.at/players/majic-branko",
-      "punkte": 9550,
-      "apnZ": 3.564,
-      "apnT": "3,564",
-      "mZ": 136,
-      "mT": "136",
-      "effZ": 61.03,
-      "effT": "61,03%",
-      "seitZ": 1731369600000,
-      "seitT": "12.11.2024",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/hr.png"
-    },
-    {
-      "platz": 175,
+      "platz": 177,
       "name": "Samuel Zippl",
       "url": "https://padel-austria.at/players/zippl-samuel",
       "punkte": 9550,
@@ -2995,7 +3012,24 @@
       "flag": "https://flagcdn.com/w40/it.png"
     },
     {
-      "platz": 177,
+      "platz": 178,
+      "name": "Florian Pichler",
+      "url": "https://padel-austria.at/players/pichler-florian",
+      "punkte": 9500,
+      "apnZ": 4.018,
+      "apnT": "4,018",
+      "mZ": 235,
+      "mT": "235",
+      "effZ": 67.23,
+      "effT": "67,23%",
+      "seitZ": 1712880000000,
+      "seitT": "12.04.2024",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/10551/large_img_3413.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 179,
       "name": "Robert Edlinger",
       "url": "https://padel-austria.at/players/edlinger-robert",
       "punkte": 9475,
@@ -3012,7 +3046,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 178,
+      "platz": 180,
       "name": "Christoph Hager",
       "url": "https://padel-austria.at/players/hager-christoph",
       "punkte": 9460,
@@ -3029,7 +3063,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 179,
+      "platz": 181,
       "name": "Mohanad Abdelhamed",
       "url": "https://padel-austria.at/players/abdelhamed-mohanad",
       "punkte": 9450,
@@ -3046,24 +3080,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 180,
-      "name": "Florian Pichler",
-      "url": "https://padel-austria.at/players/pichler-florian",
-      "punkte": 9430,
-      "apnZ": 3.736,
-      "apnT": "3,736",
-      "mZ": 223,
-      "mT": "223",
-      "effZ": 65.92,
-      "effT": "65,92%",
-      "seitZ": 1712880000000,
-      "seitT": "12.04.2024",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/10551/large_img_3413.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 181,
+      "platz": 182,
       "name": "Niki Kögl",
       "url": "https://padel-austria.at/players/koegl-niki",
       "punkte": 9425,
@@ -3080,7 +3097,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 182,
+      "platz": 183,
       "name": "Raphael Gächter",
       "url": "https://padel-austria.at/players/gaechter-raphael",
       "punkte": 9405,
@@ -3097,7 +3114,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 183,
+      "platz": 184,
       "name": "Stefan Bittermann",
       "url": "https://padel-austria.at/players/bittermann-stefan",
       "punkte": 9375,
@@ -3114,24 +3131,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 184,
-      "name": "Alexander Voura",
-      "url": "https://padel-austria.at/players/voura-alexander",
-      "punkte": 9350,
-      "apnZ": 4.005,
-      "apnT": "4,005",
-      "mZ": 105,
-      "mT": "105",
-      "effZ": 54.29,
-      "effT": "54,29%",
-      "seitZ": 1698796800000,
-      "seitT": "01.11.2023",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 184,
+      "platz": 185,
       "name": "Christian Pezzei",
       "url": "https://padel-austria.at/players/pezzei-christian",
       "punkte": 9350,
@@ -3148,7 +3148,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 186,
+      "platz": 185,
+      "name": "Alexander Voura",
+      "url": "https://padel-austria.at/players/voura-alexander",
+      "punkte": 9350,
+      "apnZ": 4.005,
+      "apnT": "4,005",
+      "mZ": 105,
+      "mT": "105",
+      "effZ": 54.29,
+      "effT": "54,29%",
+      "seitZ": 1698796800000,
+      "seitT": "01.11.2023",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 187,
       "name": "Patrick Assigal",
       "url": "https://padel-austria.at/players/assigal-patrick",
       "punkte": 9330,
@@ -3165,7 +3182,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 187,
+      "platz": 188,
       "name": "Simon Kühne",
       "url": "https://padel-austria.at/players/kuehne-simon",
       "punkte": 9305,
@@ -3182,7 +3199,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 188,
+      "platz": 189,
+      "name": "Denys Puzanov",
+      "url": "https://padel-austria.at/players/puzanov-denys",
+      "punkte": 9250,
+      "apnZ": 4.74,
+      "apnT": "4,740",
+      "mZ": 180,
+      "mT": "180",
+      "effZ": 60,
+      "effT": "60,00%",
+      "seitZ": 1758240000000,
+      "seitT": "19.09.2025",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/es.png"
+    },
+    {
+      "platz": 189,
       "name": "Michael Madlberger",
       "url": "https://padel-austria.at/players/madlberger-michael",
       "punkte": 9250,
@@ -3199,7 +3233,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 189,
+      "platz": 191,
       "name": "Marcello Rossi",
       "url": "https://padel-austria.at/players/rossi-marcello",
       "punkte": 9230,
@@ -3216,24 +3250,7 @@
       "flag": "https://flagcdn.com/w40/za.png"
     },
     {
-      "platz": 190,
-      "name": "Denys Puzanov",
-      "url": "https://padel-austria.at/players/puzanov-denys",
-      "punkte": 9200,
-      "apnZ": 4.66,
-      "apnT": "4,660",
-      "mZ": 173,
-      "mT": "173",
-      "effZ": 58.96,
-      "effT": "58,96%",
-      "seitZ": 1758240000000,
-      "seitT": "19.09.2025",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/es.png"
-    },
-    {
-      "platz": 190,
+      "platz": 192,
       "name": "Paul Madar",
       "url": "https://padel-austria.at/players/madar-paul",
       "punkte": 9200,
@@ -3250,7 +3267,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 192,
+      "platz": 193,
       "name": "David Fürk",
       "url": "https://padel-austria.at/players/fuerk-david",
       "punkte": 9150,
@@ -3267,24 +3284,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 194,
-      "name": "Thomas Wild",
-      "url": "https://padel-austria.at/players/wild-thomas",
-      "punkte": 9135,
-      "apnZ": 3.723,
-      "apnT": "3,723",
-      "mZ": 135,
-      "mT": "135",
-      "effZ": 68.15,
-      "effT": "68,15%",
-      "seitZ": 1758240000000,
-      "seitT": "19.09.2025",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/18037/large_img_7321.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 194,
+      "platz": 195,
       "name": "Peter Brenner",
       "url": "https://padel-austria.at/players/brenner-peter",
       "punkte": 9135,
@@ -3301,7 +3301,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 196,
+      "platz": 195,
+      "name": "Thomas Wild",
+      "url": "https://padel-austria.at/players/wild-thomas",
+      "punkte": 9135,
+      "apnZ": 3.723,
+      "apnT": "3,723",
+      "mZ": 135,
+      "mT": "135",
+      "effZ": 68.15,
+      "effT": "68,15%",
+      "seitZ": 1758240000000,
+      "seitT": "19.09.2025",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/18037/large_img_7321.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 197,
       "name": "Kevin Lebenbauer",
       "url": "https://padel-austria.at/players/lebenbauer-kevin",
       "punkte": 9100,
@@ -3318,7 +3335,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 197,
+      "platz": 198,
       "name": "Erik Kaspirek",
       "url": "https://padel-austria.at/players/kaspirek-erik",
       "punkte": 9080,
@@ -3335,7 +3352,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 198,
+      "platz": 199,
       "name": "Stefan Schaller",
       "url": "https://padel-austria.at/players/schaller-stefan",
       "punkte": 9025,
@@ -3352,7 +3369,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 198,
+      "platz": 199,
       "name": "Luis Buss",
       "url": "https://padel-austria.at/players/buss-luis",
       "punkte": 9025,
@@ -3369,7 +3386,7 @@
       "flag": "https://flagcdn.com/w40/de.png"
     },
     {
-      "platz": 200,
+      "platz": 201,
       "name": "Stefan Nutz",
       "url": "https://padel-austria.at/players/nutz-stefan",
       "punkte": 9000,
@@ -3386,7 +3403,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 201,
+      "platz": 202,
       "name": "Tobias Tobler",
       "url": "https://padel-austria.at/players/tobler-tobias",
       "punkte": 8990,
@@ -3403,7 +3420,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 202,
+      "platz": 203,
       "name": "Noah Schultus",
       "url": "https://padel-austria.at/players/schultus-noah",
       "punkte": 8980,
@@ -3420,7 +3437,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 203,
+      "platz": 204,
       "name": "Karl Jungmann",
       "url": "https://padel-austria.at/players/jungmann-karl",
       "punkte": 8975,
@@ -3437,7 +3454,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 204,
+      "platz": 205,
       "name": "Denis Hamulic",
       "url": "https://padel-austria.at/players/hamulic-denis",
       "punkte": 8900,
@@ -3454,7 +3471,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 205,
+      "platz": 206,
       "name": "Manuel Schaffer",
       "url": "https://padel-austria.at/players/schaffer-manuel",
       "punkte": 8890,
@@ -3471,24 +3488,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 206,
-      "name": "Florian Linke",
-      "url": "https://padel-austria.at/players/linke-florian",
-      "punkte": 8880,
-      "apnZ": 3.854,
-      "apnT": "3,854",
-      "mZ": 80,
-      "mT": "80",
-      "effZ": 60,
-      "effT": "60,00%",
-      "seitZ": 1757721600000,
-      "seitT": "13.09.2025",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/de.png"
-    },
-    {
-      "platz": 206,
+      "platz": 207,
       "name": "Lukas Eineder",
       "url": "https://padel-austria.at/players/eineder-lukas",
       "punkte": 8880,
@@ -3505,7 +3505,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 208,
+      "platz": 207,
+      "name": "Florian Linke",
+      "url": "https://padel-austria.at/players/linke-florian",
+      "punkte": 8880,
+      "apnZ": 3.854,
+      "apnT": "3,854",
+      "mZ": 80,
+      "mT": "80",
+      "effZ": 60,
+      "effT": "60,00%",
+      "seitZ": 1757721600000,
+      "seitT": "13.09.2025",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/de.png"
+    },
+    {
+      "platz": 209,
       "name": "Gabriel Wilfling",
       "url": "https://padel-austria.at/players/wilfling-gabriel",
       "punkte": 8800,
@@ -3522,7 +3539,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 209,
+      "platz": 210,
+      "name": "Johannes Karner",
+      "url": "https://padel-austria.at/players/karner-johannes",
+      "punkte": 8790,
+      "apnZ": 3.409,
+      "apnT": "3,409",
+      "mZ": 437,
+      "mT": "437",
+      "effZ": 52.86,
+      "effT": "52,86%",
+      "seitZ": 1520640000000,
+      "seitT": "10.03.2018",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/452/large_Karner.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 211,
       "name": "Thomas Janzso",
       "url": "https://padel-austria.at/players/janzso-thomas",
       "punkte": 8780,
@@ -3539,7 +3573,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 210,
+      "platz": 211,
+      "name": "Nicolas Matjasic",
+      "url": "https://padel-austria.at/players/matjasic-nicolas",
+      "punkte": 8780,
+      "apnZ": 4.571,
+      "apnT": "4,571",
+      "mZ": 210,
+      "mT": "210",
+      "effZ": 67.62,
+      "effT": "67,62%",
+      "seitZ": 1723248000000,
+      "seitT": "10.08.2024",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/11217/large_img_3510-f058b226.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 213,
       "name": "Stefan Kluppenegger",
       "url": "https://padel-austria.at/players/kluppenegger-stefan",
       "punkte": 8745,
@@ -3556,7 +3607,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 211,
+      "platz": 214,
       "name": "Heorhii Pavlenko",
       "url": "https://padel-austria.at/players/pavlenko-heorhii",
       "punkte": 8700,
@@ -3573,7 +3624,7 @@
       "flag": "https://flagcdn.com/w40/ua.png"
     },
     {
-      "platz": 211,
+      "platz": 214,
       "name": "Aqib Iqbal",
       "url": "https://padel-austria.at/players/iqbal-aqib",
       "punkte": 8700,
@@ -3590,7 +3641,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 213,
+      "platz": 216,
+      "name": "Julian Lockl",
+      "url": "https://padel-austria.at/players/lockl-julian",
+      "punkte": 8695,
+      "apnZ": 4.843,
+      "apnT": "4,843",
+      "mZ": 68,
+      "mT": "68",
+      "effZ": 60.29,
+      "effT": "60,29%",
+      "seitZ": 1665705600000,
+      "seitT": "14.10.2022",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 217,
       "name": "Markus Wruntschko",
       "url": "https://padel-austria.at/players/wruntschko-markus",
       "punkte": 8690,
@@ -3607,7 +3675,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 214,
+      "platz": 218,
       "name": "Paul Habjanic",
       "url": "https://padel-austria.at/players/habjanic-paul",
       "punkte": 8675,
@@ -3624,7 +3692,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 215,
+      "platz": 219,
       "name": "Bernd Prenter",
       "url": "https://padel-austria.at/players/prenter-bernd-69ea695c-665a-402d-af91-7bf8779a0b4f",
       "punkte": 8670,
@@ -3641,7 +3709,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 216,
+      "platz": 220,
       "name": "Tobias Bauer",
       "url": "https://padel-austria.at/players/bauer-tobias",
       "punkte": 8650,
@@ -3658,7 +3726,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 217,
+      "platz": 221,
       "name": "Georg Pölzl",
       "url": "https://padel-austria.at/players/poelzl-georg",
       "punkte": 8630,
@@ -3675,58 +3743,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 217,
-      "name": "Johannes Kratz",
-      "url": "https://padel-austria.at/players/kratz-johannes",
-      "punkte": 8630,
-      "apnZ": 4.887,
-      "apnT": "4,887",
-      "mZ": 98,
-      "mT": "98",
-      "effZ": 65.31,
-      "effT": "65,31%",
-      "seitZ": 1651795200000,
-      "seitT": "06.05.2022",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 217,
-      "name": "Nicolas Matjasic",
-      "url": "https://padel-austria.at/players/matjasic-nicolas",
-      "punkte": 8630,
-      "apnZ": 4.358,
-      "apnT": "4,358",
-      "mZ": 204,
-      "mT": "204",
-      "effZ": 66.67,
-      "effT": "66,67%",
-      "seitZ": 1723248000000,
-      "seitT": "10.08.2024",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/11217/large_img_3510-f058b226.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 217,
-      "name": "Christoph Weber",
-      "url": "https://padel-austria.at/players/weber-christoph-a76f38a0-4636-495e-a3bd-2ad606148adf",
-      "punkte": 8630,
-      "apnZ": 3.833,
-      "apnT": "3,833",
-      "mZ": 182,
-      "mT": "182",
-      "effZ": 67.58,
-      "effT": "67,58%",
-      "seitZ": 1743292800000,
-      "seitT": "30.03.2025",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/15543/large_img_5125.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 217,
+      "platz": 221,
       "name": "Niko Djelic",
       "url": "https://padel-austria.at/players/djelic-niko",
       "punkte": 8630,
@@ -3743,7 +3760,58 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 222,
+      "platz": 221,
+      "name": "Johannes Kratz",
+      "url": "https://padel-austria.at/players/kratz-johannes",
+      "punkte": 8630,
+      "apnZ": 4.887,
+      "apnT": "4,887",
+      "mZ": 98,
+      "mT": "98",
+      "effZ": 65.31,
+      "effT": "65,31%",
+      "seitZ": 1651795200000,
+      "seitT": "06.05.2022",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 224,
+      "name": "Stefan Friessnegger",
+      "url": "https://padel-austria.at/players/friessnegger-stefan",
+      "punkte": 8625,
+      "apnZ": 4.257,
+      "apnT": "4,257",
+      "mZ": 158,
+      "mT": "158",
+      "effZ": 73.42,
+      "effT": "73,42%",
+      "seitZ": 1777852800000,
+      "seitT": "04.05.2026",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/24977/large_img_2170-fd942971.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 225,
+      "name": "Christoph Weber",
+      "url": "https://padel-austria.at/players/weber-christoph-a76f38a0-4636-495e-a3bd-2ad606148adf",
+      "punkte": 8600,
+      "apnZ": 3.573,
+      "apnT": "3,573",
+      "mZ": 186,
+      "mT": "186",
+      "effZ": 67.2,
+      "effT": "67,20%",
+      "seitZ": 1743292800000,
+      "seitT": "30.03.2025",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/15543/large_img_5125.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 225,
       "name": "Daniel Da Fischer",
       "url": "https://padel-austria.at/players/fischer-daniel-da",
       "punkte": 8600,
@@ -3760,7 +3828,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 222,
+      "platz": 225,
       "name": "Manuel Lurger",
       "url": "https://padel-austria.at/players/lurger-manuel",
       "punkte": 8600,
@@ -3777,7 +3845,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 224,
+      "platz": 228,
       "name": "Martin Haas",
       "url": "https://padel-austria.at/players/haas-martin",
       "punkte": 8590,
@@ -3794,24 +3862,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 224,
-      "name": "Johannes Karner",
-      "url": "https://padel-austria.at/players/karner-johannes",
-      "punkte": 8590,
-      "apnZ": 3.459,
-      "apnT": "3,459",
-      "mZ": 434,
-      "mT": "434",
-      "effZ": 52.76,
-      "effT": "52,76%",
-      "seitZ": 1520640000000,
-      "seitT": "10.03.2018",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/452/large_Karner.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 226,
+      "platz": 229,
       "name": "Christian Sereinigg",
       "url": "https://padel-austria.at/players/sereinigg-christian",
       "punkte": 8560,
@@ -3828,7 +3879,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 227,
+      "platz": 230,
       "name": "Marko Mrsic",
       "url": "https://padel-austria.at/players/mrsic-marko",
       "punkte": 8555,
@@ -3845,7 +3896,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 228,
+      "platz": 231,
       "name": "Christian Ebner",
       "url": "https://padel-austria.at/players/ebner-christian",
       "punkte": 8550,
@@ -3862,7 +3913,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 229,
+      "platz": 232,
       "name": "Mikele Farkas",
       "url": "https://padel-austria.at/players/farkas-mikele",
       "punkte": 8530,
@@ -3879,24 +3930,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 230,
-      "name": "Stefan Friessnegger",
-      "url": "https://padel-austria.at/players/friessnegger-stefan",
-      "punkte": 8525,
-      "apnZ": 4.076,
-      "apnT": "4,076",
-      "mZ": 154,
-      "mT": "154",
-      "effZ": 72.73,
-      "effT": "72,73%",
-      "seitZ": 1777852800000,
-      "seitT": "04.05.2026",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/24977/large_img_2170-fd942971.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 231,
+      "platz": 233,
       "name": "Valentin Dodig",
       "url": "https://padel-austria.at/players/dodig-valentin",
       "punkte": 8520,
@@ -3913,7 +3947,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 232,
+      "platz": 234,
       "name": "Alen Dzijan",
       "url": "https://padel-austria.at/players/dzijan-alen",
       "punkte": 8500,
@@ -3930,7 +3964,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 233,
+      "platz": 235,
       "name": "Markus Mayer88",
       "url": "https://padel-austria.at/players/mayer88-markus",
       "punkte": 8485,
@@ -3947,7 +3981,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 234,
+      "platz": 236,
       "name": "Felix Rockenschaub",
       "url": "https://padel-austria.at/players/rockenschaub-felix",
       "punkte": 8480,
@@ -3964,7 +3998,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 235,
+      "platz": 237,
       "name": "Moritz Wittmann",
       "url": "https://padel-austria.at/players/wittmann-moritz",
       "punkte": 8460,
@@ -3981,7 +4015,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 236,
+      "platz": 238,
       "name": "Josip Mrsic",
       "url": "https://padel-austria.at/players/mrsic-josip",
       "punkte": 8455,
@@ -3998,24 +4032,7 @@
       "flag": "https://flagcdn.com/w40/hr.png"
     },
     {
-      "platz": 236,
-      "name": "Frederick Jerich",
-      "url": "https://padel-austria.at/players/jerich-frederick",
-      "punkte": 8455,
-      "apnZ": 3.394,
-      "apnT": "3,394",
-      "mZ": 355,
-      "mT": "355",
-      "effZ": 50.42,
-      "effT": "50,42%",
-      "seitZ": 1699660800000,
-      "seitT": "11.11.2023",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/9032/large_img_1090-ed368415.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 236,
+      "platz": 238,
       "name": "Sebastian Mader",
       "url": "https://padel-austria.at/players/mader-sebastian",
       "punkte": 8455,
@@ -4032,7 +4049,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 239,
+      "platz": 238,
+      "name": "Frederick Jerich",
+      "url": "https://padel-austria.at/players/jerich-frederick",
+      "punkte": 8455,
+      "apnZ": 3.394,
+      "apnT": "3,394",
+      "mZ": 355,
+      "mT": "355",
+      "effZ": 50.42,
+      "effT": "50,42%",
+      "seitZ": 1699660800000,
+      "seitT": "11.11.2023",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/9032/large_img_1090-ed368415.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 241,
       "name": "Mario Markovic",
       "url": "https://padel-austria.at/players/markovic-mario",
       "punkte": 8450,
@@ -4049,7 +4083,7 @@
       "flag": "https://flagcdn.com/w40/hr.png"
     },
     {
-      "platz": 240,
+      "platz": 242,
       "name": "Gernot Prammer",
       "url": "https://padel-austria.at/players/prammer-gernot",
       "punkte": 8440,
@@ -4066,7 +4100,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 241,
+      "platz": 242,
+      "name": "Thomas Knapp",
+      "url": "https://padel-austria.at/players/knapp-thomas",
+      "punkte": 8440,
+      "apnZ": 6.354,
+      "apnT": "6,354",
+      "mZ": 521,
+      "mT": "521",
+      "effZ": 65.83,
+      "effT": "65,83%",
+      "seitZ": 1467417600000,
+      "seitT": "02.07.2016",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/23/large_knapp-thomas.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 244,
       "name": "Lukas Laipold",
       "url": "https://padel-austria.at/players/laipold-lukas",
       "punkte": 8435,
@@ -4083,7 +4134,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 242,
+      "platz": 245,
+      "name": "Alexander Solovykh",
+      "url": "https://padel-austria.at/players/solovykh-alexander",
+      "punkte": 8430,
+      "apnZ": 2.537,
+      "apnT": "2,537",
+      "mZ": 288,
+      "mT": "288",
+      "effZ": 46.18,
+      "effT": "46,18%",
+      "seitZ": 1743811200000,
+      "seitT": "05.04.2025",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/15010/large_IMG_1011.jpg",
+      "flag": "https://flagcdn.com/w40/jp.png"
+    },
+    {
+      "platz": 245,
       "name": "Christoph Schrottmayer",
       "url": "https://padel-austria.at/players/schrottmayer-christoph",
       "punkte": 8430,
@@ -4100,7 +4168,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 243,
+      "platz": 247,
       "name": "Philipp Mahringer",
       "url": "https://padel-austria.at/players/mahringer-philipp",
       "punkte": 8390,
@@ -4117,24 +4185,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 244,
-      "name": "Stefan Herbert",
-      "url": "https://padel-austria.at/players/herbert-stefan",
-      "punkte": 8380,
-      "apnZ": 2.65,
-      "apnT": "2,650",
-      "mZ": 188,
-      "mT": "188",
-      "effZ": 66.49,
-      "effT": "66,49%",
-      "seitZ": 1725667200000,
-      "seitT": "07.09.2024",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 244,
+      "platz": 248,
       "name": "Jochen Danzer",
       "url": "https://padel-austria.at/players/danzer-jochen",
       "punkte": 8380,
@@ -4151,7 +4202,41 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 246,
+      "platz": 248,
+      "name": "Stefan Herbert",
+      "url": "https://padel-austria.at/players/herbert-stefan",
+      "punkte": 8380,
+      "apnZ": 2.65,
+      "apnT": "2,650",
+      "mZ": 188,
+      "mT": "188",
+      "effZ": 66.49,
+      "effT": "66,49%",
+      "seitZ": 1725667200000,
+      "seitT": "07.09.2024",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 248,
+      "name": "André Salzer",
+      "url": "https://padel-austria.at/players/salzer-andre",
+      "punkte": 8380,
+      "apnZ": 3.825,
+      "apnT": "3,825",
+      "mZ": 152,
+      "mT": "152",
+      "effZ": 63.16,
+      "effT": "63,16%",
+      "seitZ": 1729900800000,
+      "seitT": "26.10.2024",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 251,
       "name": "Rene Wilding",
       "url": "https://padel-austria.at/players/wilding-rene",
       "punkte": 8370,
@@ -4168,7 +4253,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 246,
+      "platz": 251,
+      "name": "Christian Hörzer",
+      "url": "https://padel-austria.at/players/hoerzer-christian",
+      "punkte": 8370,
+      "apnZ": 4.05,
+      "apnT": "4,050",
+      "mZ": 210,
+      "mT": "210",
+      "effZ": 61.43,
+      "effT": "61,43%",
+      "seitZ": 1705622400000,
+      "seitT": "19.01.2024",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 251,
       "name": "Paul Tumfart",
       "url": "https://padel-austria.at/players/tumfart-paul",
       "punkte": 8370,
@@ -4185,41 +4287,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 248,
-      "name": "Alexander Solovykh",
-      "url": "https://padel-austria.at/players/solovykh-alexander",
-      "punkte": 8360,
-      "apnZ": 2.214,
-      "apnT": "2,214",
-      "mZ": 281,
-      "mT": "281",
-      "effZ": 45.2,
-      "effT": "45,20%",
-      "seitZ": 1743811200000,
-      "seitT": "05.04.2025",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/15010/large_IMG_1011.jpg",
-      "flag": "https://flagcdn.com/w40/jp.png"
-    },
-    {
-      "platz": 248,
-      "name": "Patrick Stromberger",
-      "url": "https://padel-austria.at/players/stromberger-patrick",
-      "punkte": 8360,
-      "apnZ": 3.652,
-      "apnT": "3,652",
-      "mZ": 237,
-      "mT": "237",
-      "effZ": 59.07,
-      "effT": "59,07%",
-      "seitZ": 1721174400000,
-      "seitT": "17.07.2024",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 250,
+      "platz": 254,
       "name": "Manuel Binici",
       "url": "https://padel-austria.at/players/binici-manuel",
       "punkte": 8350,
@@ -4236,24 +4304,7 @@
       "flag": "https://flagcdn.com/w40/it.png"
     },
     {
-      "platz": 250,
-      "name": "Thomas Nussbichler",
-      "url": "https://padel-austria.at/players/nussbichler-thomas",
-      "punkte": 8350,
-      "apnZ": 3.677,
-      "apnT": "3,677",
-      "mZ": 290,
-      "mT": "290",
-      "effZ": 60.69,
-      "effT": "60,69%",
-      "seitZ": 1634428800000,
-      "seitT": "17.10.2021",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 252,
+      "platz": 255,
       "name": "Markus Feigl",
       "url": "https://padel-austria.at/players/feigl-markus",
       "punkte": 8345,
@@ -4270,24 +4321,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 253,
-      "name": "Markus Pirker-Rodrix",
-      "url": "https://padel-austria.at/players/pirker-rodrix-markus",
-      "punkte": 8335,
-      "apnZ": 3.356,
-      "apnT": "3,356",
-      "mZ": 118,
-      "mT": "118",
-      "effZ": 53.39,
-      "effT": "53,39%",
-      "seitZ": 1662854400000,
-      "seitT": "11.09.2022",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/2539/large_potrait_markus.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 253,
+      "platz": 256,
       "name": "David Petrovici",
       "url": "https://padel-austria.at/players/petrovici-david",
       "punkte": 8335,
@@ -4304,7 +4338,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 255,
+      "platz": 256,
+      "name": "Markus Pirker-Rodrix",
+      "url": "https://padel-austria.at/players/pirker-rodrix-markus",
+      "punkte": 8335,
+      "apnZ": 3.356,
+      "apnT": "3,356",
+      "mZ": 118,
+      "mT": "118",
+      "effZ": 53.39,
+      "effT": "53,39%",
+      "seitZ": 1662854400000,
+      "seitT": "11.09.2022",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/2539/large_potrait_markus.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 258,
       "name": "Simon Traxler",
       "url": "https://padel-austria.at/players/traxler-simon",
       "punkte": 8330,
@@ -4321,24 +4372,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 255,
-      "name": "Felix Rieger",
-      "url": "https://padel-austria.at/players/rieger-felix",
-      "punkte": 8330,
-      "apnZ": 4.243,
-      "apnT": "4,243",
-      "mZ": 163,
-      "mT": "163",
-      "effZ": 67.48,
-      "effT": "67,48%",
-      "seitZ": 1766880000000,
-      "seitT": "28.12.2025",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 255,
+      "platz": 258,
       "name": "Ricardo Rubio Rumí",
       "url": "https://padel-austria.at/players/rubio-rumi-ricardo",
       "punkte": 8330,
@@ -4355,41 +4389,24 @@
       "flag": "https://flagcdn.com/w40/es.png"
     },
     {
-      "platz": 255,
-      "name": "André Salzer",
-      "url": "https://padel-austria.at/players/salzer-andre",
+      "platz": 258,
+      "name": "Felix Rieger",
+      "url": "https://padel-austria.at/players/rieger-felix",
       "punkte": 8330,
-      "apnZ": 3.736,
-      "apnT": "3,736",
-      "mZ": 148,
-      "mT": "148",
-      "effZ": 62.84,
-      "effT": "62,84%",
-      "seitZ": 1729900800000,
-      "seitT": "26.10.2024",
+      "apnZ": 4.243,
+      "apnT": "4,243",
+      "mZ": 163,
+      "mT": "163",
+      "effZ": 67.48,
+      "effT": "67,48%",
+      "seitZ": 1766880000000,
+      "seitT": "28.12.2025",
       "seitV2": true,
       "bild": "",
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 259,
-      "name": "Christian Hörzer",
-      "url": "https://padel-austria.at/players/hoerzer-christian",
-      "punkte": 8320,
-      "apnZ": 3.754,
-      "apnT": "3,754",
-      "mZ": 204,
-      "mT": "204",
-      "effZ": 60.78,
-      "effT": "60,78%",
-      "seitZ": 1705622400000,
-      "seitT": "19.01.2024",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 260,
+      "platz": 261,
       "name": "Stephan Böhm",
       "url": "https://padel-austria.at/players/boehm-stephan",
       "punkte": 8310,
@@ -4406,7 +4423,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 261,
+      "platz": 262,
       "name": "Demian Hitzler",
       "url": "https://padel-austria.at/players/hitzler-demian",
       "punkte": 8300,
@@ -4423,7 +4440,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 262,
+      "platz": 263,
       "name": "Gerald Varilek",
       "url": "https://padel-austria.at/players/varilek-gerald",
       "punkte": 8290,
@@ -4440,7 +4457,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 262,
+      "platz": 263,
       "name": "Patrick Pöstinger",
       "url": "https://padel-austria.at/players/poestinger-patrick",
       "punkte": 8290,
@@ -4457,7 +4474,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 264,
+      "platz": 265,
+      "name": "Marc Giuliani",
+      "url": "https://padel-austria.at/players/giuliani-marc",
+      "punkte": 8270,
+      "apnZ": 4.201,
+      "apnT": "4,201",
+      "mZ": 223,
+      "mT": "223",
+      "effZ": 57.4,
+      "effT": "57,40%",
+      "seitZ": 1530835200000,
+      "seitT": "06.07.2018",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/523/large_7b8852c9-6659-40cc-b4bb-3b9a03e6825c-c03cf4e7.jpg",
+      "flag": "https://flagcdn.com/w40/it.png"
+    },
+    {
+      "platz": 266,
       "name": "Daniel Meier",
       "url": "https://padel-austria.at/players/meier-daniel",
       "punkte": 8265,
@@ -4474,41 +4508,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 265,
-      "name": "André Spitzinger",
-      "url": "https://padel-austria.at/players/spitzinger-andre",
-      "punkte": 8260,
-      "apnZ": 4.348,
-      "apnT": "4,348",
-      "mZ": 337,
-      "mT": "337",
-      "effZ": 58.46,
-      "effT": "58,46%",
-      "seitZ": 1677196800000,
-      "seitT": "24.02.2023",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/5893/large_E4ED55D4-6C36-48CF-B320-18CB8B7CC717.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 266,
-      "name": "Lucas Orduña Dejoz",
-      "url": "https://padel-austria.at/players/orduna-dejoz-lucas",
+      "platz": 267,
+      "name": "Sergey Zaychenko",
+      "url": "https://padel-austria.at/players/zaychenko-sergey",
       "punkte": 8250,
-      "apnZ": 6.7,
-      "apnT": "6,700",
-      "mZ": 11,
-      "mT": "11",
-      "effZ": 81.82,
-      "effT": "81,82%",
-      "seitZ": 1794009600000,
-      "seitT": "07.11.2026",
+      "apnZ": 3.377,
+      "apnT": "3,377",
+      "mZ": 681,
+      "mT": "681",
+      "effZ": 55.95,
+      "effT": "55,95%",
+      "seitZ": 1669161600000,
+      "seitT": "23.11.2022",
       "seitV2": true,
       "bild": "",
-      "flag": "https://flagcdn.com/w40/es.png"
+      "flag": "https://flagcdn.com/w40/ua.png"
     },
     {
-      "platz": 266,
+      "platz": 267,
       "name": "Mario Loserth",
       "url": "https://padel-austria.at/players/loserth-mario",
       "punkte": 8250,
@@ -4525,7 +4542,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 266,
+      "platz": 267,
       "name": "Paul Pörtner",
       "url": "https://padel-austria.at/players/poertner-paul",
       "punkte": 8250,
@@ -4542,7 +4559,7 @@
       "flag": "https://flagcdn.com/w40/de.png"
     },
     {
-      "platz": 269,
+      "platz": 270,
       "name": "Günther Malcher",
       "url": "https://padel-austria.at/players/malcher-guenther",
       "punkte": 8230,
@@ -4559,7 +4576,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 269,
+      "platz": 270,
       "name": "Samuel Boruta",
       "url": "https://padel-austria.at/players/boruta-samuel",
       "punkte": 8230,
@@ -4574,23 +4591,6 @@
       "seitV2": true,
       "bild": "",
       "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 269,
-      "name": "Sergey Zaychenko",
-      "url": "https://padel-austria.at/players/zaychenko-sergey",
-      "punkte": 8230,
-      "apnZ": 3.038,
-      "apnT": "3,038",
-      "mZ": 666,
-      "mT": "666",
-      "effZ": 55.71,
-      "effT": "55,71%",
-      "seitZ": 1669161600000,
-      "seitT": "23.11.2022",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/ua.png"
     },
     {
       "platz": 272,
@@ -4628,6 +4628,23 @@
     },
     {
       "platz": 274,
+      "name": "Patrick Stromberger",
+      "url": "https://padel-austria.at/players/stromberger-patrick",
+      "punkte": 8210,
+      "apnZ": 3.652,
+      "apnT": "3,652",
+      "mZ": 237,
+      "mT": "237",
+      "effZ": 59.07,
+      "effT": "59,07%",
+      "seitZ": 1721174400000,
+      "seitT": "17.07.2024",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 275,
       "name": "Roland Novak",
       "url": "https://padel-austria.at/players/novak-roland",
       "punkte": 8190,
@@ -4639,23 +4656,6 @@
       "effT": "57,09%",
       "seitZ": 1594425600000,
       "seitT": "11.07.2020",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 274,
-      "name": "Sebastian Legat",
-      "url": "https://padel-austria.at/players/legat-sebastian",
-      "punkte": 8190,
-      "apnZ": 4.073,
-      "apnT": "4,073",
-      "mZ": 71,
-      "mT": "71",
-      "effZ": 64.79,
-      "effT": "64,79%",
-      "seitZ": 1758931200000,
-      "seitT": "27.09.2025",
       "seitV2": true,
       "bild": "",
       "flag": "https://flagcdn.com/w40/at.png"
@@ -4679,23 +4679,6 @@
     },
     {
       "platz": 277,
-      "name": "Julian Lockl",
-      "url": "https://padel-austria.at/players/lockl-julian",
-      "punkte": 8170,
-      "apnZ": 4.826,
-      "apnT": "4,826",
-      "mZ": 66,
-      "mT": "66",
-      "effZ": 60.61,
-      "effT": "60,61%",
-      "seitZ": 1665705600000,
-      "seitT": "14.10.2022",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 278,
       "name": "Roman Kaltenbrunner",
       "url": "https://padel-austria.at/players/kaltenbrunner-roman",
       "punkte": 8145,
@@ -4712,7 +4695,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 279,
+      "platz": 278,
       "name": "Alexander Wernig",
       "url": "https://padel-austria.at/players/wernig-alexander",
       "punkte": 8140,
@@ -4729,7 +4712,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 280,
+      "platz": 279,
       "name": "Felix Rößler",
       "url": "https://padel-austria.at/players/roessler-felix",
       "punkte": 8130,
@@ -4746,7 +4729,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 281,
+      "platz": 280,
       "name": "Dominik Rathgöb",
       "url": "https://padel-austria.at/players/rathgoeb-dominik",
       "punkte": 8125,
@@ -4763,7 +4746,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 282,
+      "platz": 281,
       "name": "Paul Hosek",
       "url": "https://padel-austria.at/players/hosek-paul",
       "punkte": 8120,
@@ -4780,24 +4763,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 283,
-      "name": "Bartłomiej Szewczyk",
-      "url": "https://padel-austria.at/players/szewczyk-bartlomiej",
-      "punkte": 8105,
-      "apnZ": 3.877,
-      "apnT": "3,877",
-      "mZ": 105,
-      "mT": "105",
-      "effZ": 60.95,
-      "effT": "60,95%",
-      "seitZ": 1744675200000,
-      "seitT": "15.04.2025",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/pl.png"
-    },
-    {
-      "platz": 283,
+      "platz": 282,
       "name": "Markus Janisch",
       "url": "https://padel-austria.at/players/janisch-markus",
       "punkte": 8105,
@@ -4814,7 +4780,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 285,
+      "platz": 282,
+      "name": "Bartłomiej Szewczyk",
+      "url": "https://padel-austria.at/players/szewczyk-bartlomiej",
+      "punkte": 8105,
+      "apnZ": 3.877,
+      "apnT": "3,877",
+      "mZ": 105,
+      "mT": "105",
+      "effZ": 60.95,
+      "effT": "60,95%",
+      "seitZ": 1744675200000,
+      "seitT": "15.04.2025",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/pl.png"
+    },
+    {
+      "platz": 284,
       "name": "Manuel Kleinböck",
       "url": "https://padel-austria.at/players/kleinboeck-manuel",
       "punkte": 8100,
@@ -4831,24 +4814,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 286,
-      "name": "Markus Witura",
-      "url": "https://padel-austria.at/players/witura-markus",
-      "punkte": 8080,
-      "apnZ": 4.674,
-      "apnT": "4,674",
-      "mZ": 551,
-      "mT": "551",
-      "effZ": 59.71,
-      "effT": "59,71%",
-      "seitZ": 1634342400000,
-      "seitT": "16.10.2021",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/2464/large_img_9130.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 286,
+      "platz": 285,
       "name": "Andreas Hahnenkamp",
       "url": "https://padel-austria.at/players/hahnenkamp-andreas",
       "punkte": 8080,
@@ -4865,7 +4831,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 286,
+      "platz": 285,
       "name": "Markus Treiber",
       "url": "https://padel-austria.at/players/treiber-markus",
       "punkte": 8080,
@@ -4882,7 +4848,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 289,
+      "platz": 285,
+      "name": "Markus Witura",
+      "url": "https://padel-austria.at/players/witura-markus",
+      "punkte": 8080,
+      "apnZ": 4.674,
+      "apnT": "4,674",
+      "mZ": 551,
+      "mT": "551",
+      "effZ": 59.71,
+      "effT": "59,71%",
+      "seitZ": 1634342400000,
+      "seitT": "16.10.2021",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/2464/large_img_9130.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 288,
       "name": "Christian Ludwig",
       "url": "https://padel-austria.at/players/ludwig-christian",
       "punkte": 8075,
@@ -4899,7 +4882,58 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
+      "platz": 289,
+      "name": "Sebastian Legat",
+      "url": "https://padel-austria.at/players/legat-sebastian",
+      "punkte": 8060,
+      "apnZ": 4.073,
+      "apnT": "4,073",
+      "mZ": 71,
+      "mT": "71",
+      "effZ": 64.79,
+      "effT": "64,79%",
+      "seitZ": 1758931200000,
+      "seitT": "27.09.2025",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
       "platz": 290,
+      "name": "Nemanja Ristanovic",
+      "url": "https://padel-austria.at/players/ristanovic-nemanja",
+      "punkte": 8055,
+      "apnZ": 3.76,
+      "apnT": "3,760",
+      "mZ": 87,
+      "mT": "87",
+      "effZ": 63.22,
+      "effT": "63,22%",
+      "seitZ": 1683590400000,
+      "seitT": "09.05.2023",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/rs.png"
+    },
+    {
+      "platz": 290,
+      "name": "Vuk Jovanovic",
+      "url": "https://padel-austria.at/players/jovanovic-vuk",
+      "punkte": 8055,
+      "apnZ": 3.767,
+      "apnT": "3,767",
+      "mZ": 82,
+      "mT": "82",
+      "effZ": 63.41,
+      "effT": "63,41%",
+      "seitZ": 1683590400000,
+      "seitT": "09.05.2023",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/rs.png"
+    },
+    {
+      "platz": 292,
       "name": "Stefano De Martin",
       "url": "https://padel-austria.at/players/de-martin-stefano",
       "punkte": 8035,
@@ -4916,7 +4950,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 291,
+      "platz": 293,
       "name": "Michael Ganhör",
       "url": "https://padel-austria.at/players/ganhoer-michael",
       "punkte": 8030,
@@ -4933,7 +4967,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 292,
+      "platz": 294,
+      "name": "Dawid Gostek",
+      "url": "https://padel-austria.at/players/gostek-dawid",
+      "punkte": 8020,
+      "apnZ": 3.031,
+      "apnT": "3,031",
+      "mZ": 318,
+      "mT": "318",
+      "effZ": 61.64,
+      "effT": "61,64%",
+      "seitZ": 1706227200000,
+      "seitT": "26.01.2024",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/9660/large_img-20251025-wa0010.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 294,
       "name": "Lukas Schleifer",
       "url": "https://padel-austria.at/players/schleifer-lukas",
       "punkte": 8020,
@@ -4950,7 +5001,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 293,
+      "platz": 296,
       "name": "Gernot Pichler",
       "url": "https://padel-austria.at/players/pichler-gernot",
       "punkte": 8010,
@@ -4967,24 +5018,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 294,
-      "name": "Thomas Kiss",
-      "url": "https://padel-austria.at/players/kiss-thomas",
-      "punkte": 8000,
-      "apnZ": 2.473,
-      "apnT": "2,473",
-      "mZ": 497,
-      "mT": "497",
-      "effZ": 53.92,
-      "effT": "53,92%",
-      "seitZ": 1697500800000,
-      "seitT": "17.10.2023",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/8358/large_img_7464.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 294,
+      "platz": 297,
       "name": "Chu Ahgime Mungi",
       "url": "https://padel-austria.at/players/ahgime-mungi-chu",
       "punkte": 8000,
@@ -5001,24 +5035,24 @@
       "flag": "https://flagcdn.com/w40/cn.png"
     },
     {
-      "platz": 296,
-      "name": "Franco Iriart",
-      "url": "https://padel-austria.at/players/iriart-franco",
-      "punkte": 7990,
-      "apnZ": 3.679,
-      "apnT": "3,679",
-      "mZ": 107,
-      "mT": "107",
-      "effZ": 52.34,
-      "effT": "52,34%",
-      "seitZ": 1670025600000,
-      "seitT": "03.12.2022",
+      "platz": 297,
+      "name": "Thomas Kiss",
+      "url": "https://padel-austria.at/players/kiss-thomas",
+      "punkte": 8000,
+      "apnZ": 2.473,
+      "apnT": "2,473",
+      "mZ": 497,
+      "mT": "497",
+      "effZ": 53.92,
+      "effT": "53,92%",
+      "seitZ": 1697500800000,
+      "seitT": "17.10.2023",
       "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/ar.png"
+      "bild": "https://padel-austria.at/uploads/player/image/8358/large_img_7464.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 296,
+      "platz": 299,
       "name": "Matthias Weber",
       "url": "https://padel-austria.at/players/weber-matthias",
       "punkte": 7990,
@@ -5035,24 +5069,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 298,
-      "name": "Mathis Korsatko",
-      "url": "https://padel-austria.at/players/korsatko-mathis",
-      "punkte": 7960,
-      "apnZ": 2.48,
-      "apnT": "2,480",
-      "mZ": 300,
-      "mT": "300",
-      "effZ": 49.67,
-      "effT": "49,67%",
-      "seitZ": 1707436800000,
-      "seitT": "09.02.2024",
+      "platz": 299,
+      "name": "Franco Iriart",
+      "url": "https://padel-austria.at/players/iriart-franco",
+      "punkte": 7990,
+      "apnZ": 3.679,
+      "apnT": "3,679",
+      "mZ": 107,
+      "mT": "107",
+      "effZ": 52.34,
+      "effT": "52,34%",
+      "seitZ": 1670025600000,
+      "seitT": "03.12.2022",
       "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/9473/large_mathis_korsatko.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/ar.png"
     },
     {
-      "platz": 298,
+      "platz": 301,
       "name": "Christoph Reiter-Kocher",
       "url": "https://padel-austria.at/players/reiter-kocher-christoph",
       "punkte": 7960,
@@ -5069,7 +5103,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 300,
+      "platz": 301,
+      "name": "Mathis Korsatko",
+      "url": "https://padel-austria.at/players/korsatko-mathis",
+      "punkte": 7960,
+      "apnZ": 2.48,
+      "apnT": "2,480",
+      "mZ": 300,
+      "mT": "300",
+      "effZ": 49.67,
+      "effT": "49,67%",
+      "seitZ": 1707436800000,
+      "seitT": "09.02.2024",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/9473/large_mathis_korsatko.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 303,
       "name": "Michael Schlüchter",
       "url": "https://padel-austria.at/players/schluechter-michael",
       "punkte": 7950,
@@ -5086,24 +5137,7 @@
       "flag": "https://flagcdn.com/w40/ch.png"
     },
     {
-      "platz": 301,
-      "name": "Dawid Gostek",
-      "url": "https://padel-austria.at/players/gostek-dawid",
-      "punkte": 7920,
-      "apnZ": 3.082,
-      "apnT": "3,082",
-      "mZ": 311,
-      "mT": "311",
-      "effZ": 61.41,
-      "effT": "61,41%",
-      "seitZ": 1706227200000,
-      "seitT": "26.01.2024",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/9660/large_img-20251025-wa0010.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 302,
+      "platz": 304,
       "name": "Dino Musija",
       "url": "https://padel-austria.at/players/musija-dino",
       "punkte": 7910,
@@ -5120,7 +5154,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 302,
+      "platz": 304,
       "name": "Matthias Rosenberger",
       "url": "https://padel-austria.at/players/rosenberger-matthias",
       "punkte": 7910,
@@ -5137,7 +5171,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 304,
+      "platz": 306,
       "name": "Christian Pichler",
       "url": "https://padel-austria.at/players/pichler-christian-4fa79dcd-2cdc-4db9-84d2-ac9f1d4c6396",
       "punkte": 7900,
@@ -5154,7 +5188,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 304,
+      "platz": 306,
       "name": "Patrick Malik",
       "url": "https://padel-austria.at/players/malik-patrick",
       "punkte": 7900,
@@ -5171,7 +5205,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 306,
+      "platz": 308,
       "name": "Mario Habl",
       "url": "https://padel-austria.at/players/habl-mario",
       "punkte": 7895,
@@ -5188,7 +5222,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 306,
+      "platz": 308,
       "name": "Alexander Tiesenhausen",
       "url": "https://padel-austria.at/players/tiesenhausen-alexander",
       "punkte": 7895,
@@ -5205,7 +5239,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 308,
+      "platz": 310,
+      "name": "Philipp Kopecky",
+      "url": "https://padel-austria.at/players/kopecky-philipp",
+      "punkte": 7890,
+      "apnZ": 3.396,
+      "apnT": "3,396",
+      "mZ": 323,
+      "mT": "323",
+      "effZ": 55.73,
+      "effT": "55,73%",
+      "seitZ": 1636070400000,
+      "seitT": "05.11.2021",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/2617/large_137be284-3a14-4702-8bc4-041b725b24eb.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 310,
       "name": "Christoph Klösch",
       "url": "https://padel-austria.at/players/kloesch-christoph",
       "punkte": 7890,
@@ -5222,7 +5273,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 309,
+      "platz": 312,
+      "name": "André Spitzinger",
+      "url": "https://padel-austria.at/players/spitzinger-andre",
+      "punkte": 7880,
+      "apnZ": 4.348,
+      "apnT": "4,348",
+      "mZ": 337,
+      "mT": "337",
+      "effZ": 58.46,
+      "effT": "58,46%",
+      "seitZ": 1677196800000,
+      "seitT": "24.02.2023",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/5893/large_E4ED55D4-6C36-48CF-B320-18CB8B7CC717.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 313,
       "name": "Blaz Kalsek",
       "url": "https://padel-austria.at/players/kalsek-blaz",
       "punkte": 7875,
@@ -5239,7 +5307,7 @@
       "flag": "https://flagcdn.com/w40/si.png"
     },
     {
-      "platz": 310,
+      "platz": 314,
       "name": "Berni Schneider",
       "url": "https://padel-austria.at/players/schneider-berni",
       "punkte": 7860,
@@ -5256,7 +5324,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 311,
+      "platz": 315,
       "name": "Markus Putzer",
       "url": "https://padel-austria.at/players/putzer-markus",
       "punkte": 7830,
@@ -5273,7 +5341,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 312,
+      "platz": 316,
       "name": "Matthias Schenk",
       "url": "https://padel-austria.at/players/schenk-matthias",
       "punkte": 7820,
@@ -5290,7 +5358,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 313,
+      "platz": 317,
       "name": "Andreas Wagner 77",
       "url": "https://padel-austria.at/players/wagner-77-andreas",
       "punkte": 7810,
@@ -5307,41 +5375,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 314,
-      "name": "Vinzenz Wutzl",
-      "url": "https://padel-austria.at/players/wutzl-vinzenz",
-      "punkte": 7800,
-      "apnZ": 5.791,
-      "apnT": "5,791",
-      "mZ": 150,
-      "mT": "150",
-      "effZ": 66.67,
-      "effT": "66,67%",
-      "seitZ": 1628985600000,
-      "seitT": "15.08.2021",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 314,
-      "name": "Jochen Reischer",
-      "url": "https://padel-austria.at/players/reischer-jochen",
-      "punkte": 7800,
-      "apnZ": 3.648,
-      "apnT": "3,648",
-      "mZ": 104,
-      "mT": "104",
-      "effZ": 74.04,
-      "effT": "74,04%",
-      "seitZ": 1715385600000,
-      "seitT": "11.05.2024",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 314,
+      "platz": 318,
       "name": "Ricardo Thurnher",
       "url": "https://padel-austria.at/players/thurnher-ricardo",
       "punkte": 7800,
@@ -5358,7 +5392,41 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 317,
+      "platz": 318,
+      "name": "Jochen Reischer",
+      "url": "https://padel-austria.at/players/reischer-jochen",
+      "punkte": 7800,
+      "apnZ": 3.648,
+      "apnT": "3,648",
+      "mZ": 104,
+      "mT": "104",
+      "effZ": 74.04,
+      "effT": "74,04%",
+      "seitZ": 1715385600000,
+      "seitT": "11.05.2024",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 318,
+      "name": "Vinzenz Wutzl",
+      "url": "https://padel-austria.at/players/wutzl-vinzenz",
+      "punkte": 7800,
+      "apnZ": 5.791,
+      "apnT": "5,791",
+      "mZ": 150,
+      "mT": "150",
+      "effZ": 66.67,
+      "effT": "66,67%",
+      "seitZ": 1628985600000,
+      "seitT": "15.08.2021",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 321,
       "name": "Martin Grass",
       "url": "https://padel-austria.at/players/grass-martin",
       "punkte": 7790,
@@ -5375,24 +5443,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 317,
-      "name": "Daniel Frühwirth",
-      "url": "https://padel-austria.at/players/fruehwirth-daniel",
-      "punkte": 7790,
-      "apnZ": 3.103,
-      "apnT": "3,103",
-      "mZ": 276,
-      "mT": "276",
-      "effZ": 60.87,
-      "effT": "60,87%",
-      "seitZ": 1722124800000,
-      "seitT": "28.07.2024",
+      "platz": 322,
+      "name": "Alexander Marktl",
+      "url": "https://padel-austria.at/players/marktl-alexander",
+      "punkte": 7780,
+      "apnZ": 2.61,
+      "apnT": "2,610",
+      "mZ": 202,
+      "mT": "202",
+      "effZ": 50.99,
+      "effT": "50,99%",
+      "seitZ": 1745193600000,
+      "seitT": "21.04.2025",
       "seitV2": true,
-      "bild": "",
+      "bild": "https://padel-austria.at/uploads/player/image/16258/large_apu_florian_rogner_2026-08-16_190.jpg",
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 319,
+      "platz": 322,
       "name": "Raphael Ponzer",
       "url": "https://padel-austria.at/players/1010416",
       "punkte": 7780,
@@ -5409,7 +5477,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 320,
+      "platz": 324,
       "name": "Horst Zauninger",
       "url": "https://padel-austria.at/players/zauninger-horst",
       "punkte": 7770,
@@ -5426,24 +5494,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 321,
-      "name": "Rafael Hülmbauer",
-      "url": "https://padel-austria.at/players/huelmbauer-rafael",
-      "punkte": 7755,
-      "apnZ": 4.19,
-      "apnT": "4,190",
-      "mZ": 88,
-      "mT": "88",
-      "effZ": 50,
-      "effT": "50,00%",
-      "seitZ": 1684454400000,
-      "seitT": "19.05.2023",
+      "platz": 325,
+      "name": "Daniel Frühwirth",
+      "url": "https://padel-austria.at/players/fruehwirth-daniel",
+      "punkte": 7760,
+      "apnZ": 3.103,
+      "apnT": "3,103",
+      "mZ": 276,
+      "mT": "276",
+      "effZ": 60.87,
+      "effT": "60,87%",
+      "seitZ": 1722124800000,
+      "seitT": "28.07.2024",
       "seitV2": true,
       "bild": "",
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 321,
+      "platz": 326,
       "name": "Andreas Spreitzer",
       "url": "https://padel-austria.at/players/spreitzer-andreas",
       "punkte": 7755,
@@ -5460,7 +5528,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 323,
+      "platz": 326,
+      "name": "Rafael Hülmbauer",
+      "url": "https://padel-austria.at/players/huelmbauer-rafael",
+      "punkte": 7755,
+      "apnZ": 4.19,
+      "apnT": "4,190",
+      "mZ": 88,
+      "mT": "88",
+      "effZ": 50,
+      "effT": "50,00%",
+      "seitZ": 1684454400000,
+      "seitT": "19.05.2023",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 328,
       "name": "Christoph Reisinger",
       "url": "https://padel-austria.at/players/reisinger-christoph",
       "punkte": 7730,
@@ -5477,24 +5562,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 324,
-      "name": "Markus Grabner",
-      "url": "https://padel-austria.at/players/grabner-markus",
-      "punkte": 7710,
-      "apnZ": 4.193,
-      "apnT": "4,193",
-      "mZ": 210,
-      "mT": "210",
-      "effZ": 65.71,
-      "effT": "65,71%",
-      "seitZ": 1729555200000,
-      "seitT": "22.10.2024",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 324,
+      "platz": 329,
       "name": "Florian Bär",
       "url": "https://padel-austria.at/players/baer-florian",
       "punkte": 7710,
@@ -5511,24 +5579,41 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 326,
-      "name": "Stefan Winter",
-      "url": "https://padel-austria.at/players/winter-stefan",
-      "punkte": 7700,
-      "apnZ": 3.253,
-      "apnT": "3,253",
-      "mZ": 428,
-      "mT": "428",
-      "effZ": 54.21,
-      "effT": "54,21%",
-      "seitZ": 1599782400000,
-      "seitT": "11.09.2020",
+      "platz": 329,
+      "name": "Markus Grabner",
+      "url": "https://padel-austria.at/players/grabner-markus",
+      "punkte": 7710,
+      "apnZ": 4.193,
+      "apnT": "4,193",
+      "mZ": 210,
+      "mT": "210",
+      "effZ": 65.71,
+      "effT": "65,71%",
+      "seitZ": 1729555200000,
+      "seitT": "22.10.2024",
       "seitV2": true,
       "bild": "",
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 327,
+      "platz": 331,
+      "name": "Thomas Nussbichler",
+      "url": "https://padel-austria.at/players/nussbichler-thomas",
+      "punkte": 7700,
+      "apnZ": 3.677,
+      "apnT": "3,677",
+      "mZ": 290,
+      "mT": "290",
+      "effZ": 60.69,
+      "effT": "60,69%",
+      "seitZ": 1634428800000,
+      "seitT": "17.10.2021",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 332,
       "name": "Nikola Zakula",
       "url": "https://padel-austria.at/players/zakula-nikola",
       "punkte": 7680,
@@ -5545,75 +5630,7 @@
       "flag": "https://flagcdn.com/w40/ee.png"
     },
     {
-      "platz": 327,
-      "name": "Alexander Marktl",
-      "url": "https://padel-austria.at/players/marktl-alexander",
-      "punkte": 7680,
-      "apnZ": 2.958,
-      "apnT": "2,958",
-      "mZ": 190,
-      "mT": "190",
-      "effZ": 51.05,
-      "effT": "51,05%",
-      "seitZ": 1745193600000,
-      "seitT": "21.04.2025",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/16258/large_apu_florian_rogner_2026-08-16_190.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 329,
-      "name": "Marc Giuliani",
-      "url": "https://padel-austria.at/players/giuliani-marc",
-      "punkte": 7670,
-      "apnZ": 4.105,
-      "apnT": "4,105",
-      "mZ": 220,
-      "mT": "220",
-      "effZ": 56.82,
-      "effT": "56,82%",
-      "seitZ": 1530835200000,
-      "seitT": "06.07.2018",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/523/large_7b8852c9-6659-40cc-b4bb-3b9a03e6825c-c03cf4e7.jpg",
-      "flag": "https://flagcdn.com/w40/it.png"
-    },
-    {
-      "platz": 330,
-      "name": "Nicola Karl",
-      "url": "https://padel-austria.at/players/karl-nicola",
-      "punkte": 7660,
-      "apnZ": 3.325,
-      "apnT": "3,325",
-      "mZ": 103,
-      "mT": "103",
-      "effZ": 61.17,
-      "effT": "61,17%",
-      "seitZ": 1726185600000,
-      "seitT": "13.09.2024",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/de.png"
-    },
-    {
-      "platz": 330,
-      "name": "Robin Hopfer",
-      "url": "https://padel-austria.at/players/hopfer-robin",
-      "punkte": 7660,
-      "apnZ": 2.646,
-      "apnT": "2,646",
-      "mZ": 281,
-      "mT": "281",
-      "effZ": 62.28,
-      "effT": "62,28%",
-      "seitZ": 1699660800000,
-      "seitT": "11.11.2023",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/8800/large_5cf6db0f-262d-4b0d-963f-09d2b1b31345.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 330,
+      "platz": 333,
       "name": "Lorenz Sassmann",
       "url": "https://padel-austria.at/players/sassmann-lorenz",
       "punkte": 7660,
@@ -5630,7 +5647,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 330,
+      "platz": 333,
+      "name": "Robin Hopfer",
+      "url": "https://padel-austria.at/players/hopfer-robin",
+      "punkte": 7660,
+      "apnZ": 2.646,
+      "apnT": "2,646",
+      "mZ": 281,
+      "mT": "281",
+      "effZ": 62.28,
+      "effT": "62,28%",
+      "seitZ": 1699660800000,
+      "seitT": "11.11.2023",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/8800/large_5cf6db0f-262d-4b0d-963f-09d2b1b31345.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 333,
       "name": "Matthias Holzer",
       "url": "https://padel-austria.at/players/holzer-matthias",
       "punkte": 7660,
@@ -5647,7 +5681,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 334,
+      "platz": 333,
+      "name": "Nicola Karl",
+      "url": "https://padel-austria.at/players/karl-nicola",
+      "punkte": 7660,
+      "apnZ": 3.325,
+      "apnT": "3,325",
+      "mZ": 103,
+      "mT": "103",
+      "effZ": 61.17,
+      "effT": "61,17%",
+      "seitZ": 1726185600000,
+      "seitT": "13.09.2024",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/de.png"
+    },
+    {
+      "platz": 337,
       "name": "Laurenz Schaurhofer",
       "url": "https://padel-austria.at/players/schaurhofer-laurenz-20341e37-6cde-409d-884a-5cdc353ca232",
       "punkte": 7655,
@@ -5664,7 +5715,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 335,
+      "platz": 338,
       "name": "Thorsten Jojart",
       "url": "https://padel-austria.at/players/jojart-thorsten",
       "punkte": 7650,
@@ -5681,7 +5732,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 335,
+      "platz": 338,
       "name": "Simon Thurnher",
       "url": "https://padel-austria.at/players/thurnher-simon",
       "punkte": 7650,
@@ -5698,41 +5749,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 337,
-      "name": "Vuk Jovanovic",
-      "url": "https://padel-austria.at/players/jovanovic-vuk",
-      "punkte": 7630,
-      "apnZ": 3.794,
-      "apnT": "3,794",
-      "mZ": 81,
-      "mT": "81",
-      "effZ": 64.2,
-      "effT": "64,20%",
-      "seitZ": 1683590400000,
-      "seitT": "09.05.2023",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/rs.png"
-    },
-    {
-      "platz": 337,
-      "name": "Nemanja Ristanovic",
-      "url": "https://padel-austria.at/players/ristanovic-nemanja",
-      "punkte": 7630,
-      "apnZ": 3.786,
-      "apnT": "3,786",
-      "mZ": 86,
-      "mT": "86",
-      "effZ": 63.95,
-      "effT": "63,95%",
-      "seitZ": 1683590400000,
-      "seitT": "09.05.2023",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/rs.png"
-    },
-    {
-      "platz": 337,
+      "platz": 340,
       "name": "Michael Rothschädl",
       "url": "https://padel-austria.at/players/rothschaedl-michael",
       "punkte": 7630,
@@ -5749,7 +5766,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 337,
+      "platz": 340,
       "name": "Fabian Ebner",
       "url": "https://padel-austria.at/players/ebner-fabian",
       "punkte": 7630,
@@ -5766,7 +5783,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 341,
+      "platz": 342,
       "name": "Dominik Haderer",
       "url": "https://padel-austria.at/players/haderer-dominik",
       "punkte": 7620,
@@ -5783,7 +5800,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 342,
+      "platz": 343,
       "name": "Julian Glaser",
       "url": "https://padel-austria.at/players/glaser-julian",
       "punkte": 7610,
@@ -5800,7 +5817,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 343,
+      "platz": 344,
       "name": "Andreas Pachner",
       "url": "https://padel-austria.at/players/pachner-andreas",
       "punkte": 7600,
@@ -5817,7 +5834,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 344,
+      "platz": 345,
       "name": "Herbert Kohlberger",
       "url": "https://padel-austria.at/players/kohlberger-herbert",
       "punkte": 7590,
@@ -5834,41 +5851,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 345,
-      "name": "Lukas Schöffberger",
-      "url": "https://padel-austria.at/players/schoeffberger-lukas",
-      "punkte": 7580,
-      "apnZ": 3.209,
-      "apnT": "3,209",
-      "mZ": 265,
-      "mT": "265",
-      "effZ": 55.47,
-      "effT": "55,47%",
-      "seitZ": 1709942400000,
-      "seitT": "09.03.2024",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/10002/large_img_3602-833be3d0.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 345,
-      "name": "Manuel Höller-Scharf",
-      "url": "https://padel-austria.at/players/hoeller-scharf-manuel",
-      "punkte": 7580,
-      "apnZ": 3.251,
-      "apnT": "3,251",
-      "mZ": 175,
-      "mT": "175",
-      "effZ": 62.29,
-      "effT": "62,29%",
-      "seitZ": 1719532800000,
-      "seitT": "28.06.2024",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/11708/large_img-20260917-wa0006-d29a12a9.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 345,
+      "platz": 346,
       "name": "Nikolaus Fink",
       "url": "https://padel-austria.at/players/fink-nikolaus",
       "punkte": 7580,
@@ -5885,7 +5868,41 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 348,
+      "platz": 346,
+      "name": "Manuel Höller-Scharf",
+      "url": "https://padel-austria.at/players/hoeller-scharf-manuel",
+      "punkte": 7580,
+      "apnZ": 3.251,
+      "apnT": "3,251",
+      "mZ": 175,
+      "mT": "175",
+      "effZ": 62.29,
+      "effT": "62,29%",
+      "seitZ": 1719532800000,
+      "seitT": "28.06.2024",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/11708/large_img-20260917-wa0006-d29a12a9.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 346,
+      "name": "Lukas Schöffberger",
+      "url": "https://padel-austria.at/players/schoeffberger-lukas",
+      "punkte": 7580,
+      "apnZ": 3.209,
+      "apnT": "3,209",
+      "mZ": 265,
+      "mT": "265",
+      "effZ": 55.47,
+      "effT": "55,47%",
+      "seitZ": 1709942400000,
+      "seitT": "09.03.2024",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/10002/large_img_3602-833be3d0.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 349,
       "name": "Mariano Malaga",
       "url": "https://padel-austria.at/players/malaga-mariano",
       "punkte": 7570,
@@ -5902,24 +5919,7 @@
       "flag": "https://flagcdn.com/w40/pe.png"
     },
     {
-      "platz": 349,
-      "name": "Nils Petsch",
-      "url": "https://padel-austria.at/players/petsch-nils",
-      "punkte": 7550,
-      "apnZ": 3.526,
-      "apnT": "3,526",
-      "mZ": 287,
-      "mT": "287",
-      "effZ": 53.31,
-      "effT": "53,31%",
-      "seitZ": 1734566400000,
-      "seitT": "19.12.2024",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 349,
+      "platz": 350,
       "name": "Roman Scharner",
       "url": "https://padel-austria.at/players/scharner-roman",
       "punkte": 7550,
@@ -5936,24 +5936,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 351,
-      "name": "Philipp Kopecky",
-      "url": "https://padel-austria.at/players/kopecky-philipp",
-      "punkte": 7530,
-      "apnZ": 3.446,
-      "apnT": "3,446",
-      "mZ": 320,
-      "mT": "320",
-      "effZ": 55.63,
-      "effT": "55,63%",
-      "seitZ": 1636070400000,
-      "seitT": "05.11.2021",
+      "platz": 350,
+      "name": "Nils Petsch",
+      "url": "https://padel-austria.at/players/petsch-nils",
+      "punkte": 7550,
+      "apnZ": 3.526,
+      "apnT": "3,526",
+      "mZ": 287,
+      "mT": "287",
+      "effZ": 53.31,
+      "effT": "53,31%",
+      "seitZ": 1734566400000,
+      "seitT": "19.12.2024",
       "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/2617/large_137be284-3a14-4702-8bc4-041b725b24eb.jpg",
+      "bild": "",
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 351,
+      "platz": 352,
       "name": "Lucio Caruso Fassa",
       "url": "https://padel-austria.at/players/caruso-fassa-lucio",
       "punkte": 7530,
@@ -6089,7 +6089,24 @@
       "flag": "https://flagcdn.com/w40/cn.png"
     },
     {
-      "platz": 360,
+      "platz": 359,
+      "name": "Stefan Winter",
+      "url": "https://padel-austria.at/players/winter-stefan",
+      "punkte": 7450,
+      "apnZ": 3.253,
+      "apnT": "3,253",
+      "mZ": 428,
+      "mT": "428",
+      "effZ": 54.21,
+      "effT": "54,21%",
+      "seitZ": 1599782400000,
+      "seitT": "11.09.2020",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 361,
       "name": "Andreas Paal",
       "url": "https://padel-austria.at/players/paal-andreas",
       "punkte": 7440,
@@ -6106,7 +6123,41 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 361,
+      "platz": 362,
+      "name": "Sandro Keckel",
+      "url": "https://padel-austria.at/players/keckel-sandro",
+      "punkte": 7430,
+      "apnZ": 2.722,
+      "apnT": "2,722",
+      "mZ": 302,
+      "mT": "302",
+      "effZ": 60.6,
+      "effT": "60,60%",
+      "seitZ": 1765584000000,
+      "seitT": "13.12.2025",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 362,
+      "name": "Jan Osiecki",
+      "url": "https://padel-austria.at/players/osiecki-jan",
+      "punkte": 7430,
+      "apnZ": 3.847,
+      "apnT": "3,847",
+      "mZ": 111,
+      "mT": "111",
+      "effZ": 68.47,
+      "effT": "68,47%",
+      "seitZ": 1767398400000,
+      "seitT": "03.01.2026",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/pl.png"
+    },
+    {
+      "platz": 362,
       "name": "Stefan Egelseer",
       "url": "https://padel-austria.at/players/egelseer-stefan",
       "punkte": 7430,
@@ -6123,41 +6174,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 362,
-      "name": "Gregor Wolfsbauer",
-      "url": "https://padel-austria.at/players/wolfsbauer-gregor",
-      "punkte": 7410,
-      "apnZ": 4.542,
-      "apnT": "4,542",
-      "mZ": 227,
-      "mT": "227",
-      "effZ": 59.03,
-      "effT": "59,03%",
-      "seitZ": 1731110400000,
-      "seitT": "09.11.2024",
+      "platz": 365,
+      "name": "Philipp Friessnegger",
+      "url": "https://padel-austria.at/players/friessnegger-philipp-f36e8d35-2e16-4b96-802a-74536aa78056",
+      "punkte": 7425,
+      "apnZ": 3.282,
+      "apnT": "3,282",
+      "mZ": 101,
+      "mT": "101",
+      "effZ": 72.28,
+      "effT": "72,28%",
+      "seitZ": 1777852800000,
+      "seitT": "04.05.2026",
       "seitV2": true,
       "bild": "",
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 362,
-      "name": "Starlin Santos",
-      "url": "https://padel-austria.at/players/santos-starlin",
-      "punkte": 7410,
-      "apnZ": 3.592,
-      "apnT": "3,592",
-      "mZ": 286,
-      "mT": "286",
-      "effZ": 57.34,
-      "effT": "57,34%",
-      "seitZ": 1662768000000,
-      "seitT": "10.09.2022",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/4513/large_2093a818-9fc4-498d-bb54-e6028220fcbf.jpg",
-      "flag": "https://flagcdn.com/w40/do.png"
-    },
-    {
-      "platz": 362,
+      "platz": 366,
       "name": "Nino Teibl",
       "url": "https://padel-austria.at/players/teibl-nino",
       "punkte": 7410,
@@ -6174,24 +6208,41 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 365,
-      "name": "Alfred Kopfer",
-      "url": "https://padel-austria.at/players/kopfer-alfred",
-      "punkte": 7405,
-      "apnZ": 2.067,
-      "apnT": "2,067",
-      "mZ": 93,
-      "mT": "93",
-      "effZ": 49.46,
-      "effT": "49,46%",
-      "seitZ": 1773964800000,
-      "seitT": "20.03.2026",
+      "platz": 366,
+      "name": "Starlin Santos",
+      "url": "https://padel-austria.at/players/santos-starlin",
+      "punkte": 7410,
+      "apnZ": 3.592,
+      "apnT": "3,592",
+      "mZ": 286,
+      "mT": "286",
+      "effZ": 57.34,
+      "effT": "57,34%",
+      "seitZ": 1662768000000,
+      "seitT": "10.09.2022",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/4513/large_2093a818-9fc4-498d-bb54-e6028220fcbf.jpg",
+      "flag": "https://flagcdn.com/w40/do.png"
+    },
+    {
+      "platz": 366,
+      "name": "Gregor Wolfsbauer",
+      "url": "https://padel-austria.at/players/wolfsbauer-gregor",
+      "punkte": 7410,
+      "apnZ": 4.542,
+      "apnT": "4,542",
+      "mZ": 227,
+      "mT": "227",
+      "effZ": 59.03,
+      "effT": "59,03%",
+      "seitZ": 1731110400000,
+      "seitT": "09.11.2024",
       "seitV2": true,
       "bild": "",
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 365,
+      "platz": 369,
       "name": "Dominik Luif",
       "url": "https://padel-austria.at/players/luif-dominik",
       "punkte": 7405,
@@ -6208,24 +6259,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 365,
-      "name": "Julian Stummer",
-      "url": "https://padel-austria.at/players/stummer-julian-805ea4bb-25d5-41bd-b9eb-5f04dcef78ee",
-      "punkte": 7405,
-      "apnZ": 3.725,
-      "apnT": "3,725",
-      "mZ": 102,
-      "mT": "102",
-      "effZ": 63.73,
-      "effT": "63,73%",
-      "seitZ": 1653091200000,
-      "seitT": "21.05.2022",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/3284/large_img_3341.jpg",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 365,
+      "platz": 369,
       "name": "Felix Gaisberger",
       "url": "https://padel-austria.at/players/gaisberger-felix",
       "punkte": 7405,
@@ -6243,23 +6277,40 @@
     },
     {
       "platz": 369,
-      "name": "Bernhard Boisits",
-      "url": "https://padel-austria.at/players/boisits-bernhard",
-      "punkte": 7400,
-      "apnZ": 3.764,
-      "apnT": "3,764",
-      "mZ": 131,
-      "mT": "131",
-      "effZ": 60.31,
-      "effT": "60,31%",
-      "seitZ": 1711411200000,
-      "seitT": "26.03.2024",
+      "name": "Julian Stummer",
+      "url": "https://padel-austria.at/players/stummer-julian-805ea4bb-25d5-41bd-b9eb-5f04dcef78ee",
+      "punkte": 7405,
+      "apnZ": 3.725,
+      "apnT": "3,725",
+      "mZ": 102,
+      "mT": "102",
+      "effZ": 63.73,
+      "effT": "63,73%",
+      "seitZ": 1653091200000,
+      "seitT": "21.05.2022",
       "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/5804/large_img_2677.jpg",
+      "bild": "https://padel-austria.at/uploads/player/image/3284/large_img_3341.jpg",
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
       "platz": 369,
+      "name": "Alfred Kopfer",
+      "url": "https://padel-austria.at/players/kopfer-alfred",
+      "punkte": 7405,
+      "apnZ": 2.067,
+      "apnT": "2,067",
+      "mZ": 93,
+      "mT": "93",
+      "effZ": 49.46,
+      "effT": "49,46%",
+      "seitZ": 1773964800000,
+      "seitT": "20.03.2026",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 373,
       "name": "Alexander Kinzl",
       "url": "https://padel-austria.at/players/kinzl-alexander",
       "punkte": 7400,
@@ -6276,7 +6327,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 371,
+      "platz": 373,
+      "name": "Bernhard Boisits",
+      "url": "https://padel-austria.at/players/boisits-bernhard",
+      "punkte": 7400,
+      "apnZ": 3.764,
+      "apnT": "3,764",
+      "mZ": 131,
+      "mT": "131",
+      "effZ": 60.31,
+      "effT": "60,31%",
+      "seitZ": 1711411200000,
+      "seitT": "26.03.2024",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/5804/large_img_2677.jpg",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 375,
       "name": "Marvin Pechacek",
       "url": "https://padel-austria.at/players/pechacek-marvin",
       "punkte": 7390,
@@ -6293,7 +6361,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 372,
+      "platz": 376,
       "name": "Daniel Castejon",
       "url": "https://padel-austria.at/players/castejon-daniel-e6611755-4426-4db5-8487-07b4cdf6b29d",
       "punkte": 7380,
@@ -6310,7 +6378,24 @@
       "flag": "https://flagcdn.com/w40/es.png"
     },
     {
-      "platz": 373,
+      "platz": 376,
+      "name": "Timo Klösch",
+      "url": "https://padel-austria.at/players/kloesch-timo",
+      "punkte": 7380,
+      "apnZ": 3.57,
+      "apnT": "3,570",
+      "mZ": 78,
+      "mT": "78",
+      "effZ": 70.51,
+      "effT": "70,51%",
+      "seitZ": 1774742400000,
+      "seitT": "29.03.2026",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 378,
       "name": "Ruud Gorris",
       "url": "https://padel-austria.at/players/gorris-ruud",
       "punkte": 7355,
@@ -6327,24 +6412,7 @@
       "flag": "https://flagcdn.com/w40/nl.png"
     },
     {
-      "platz": 374,
-      "name": "Jan Nefischer",
-      "url": "https://padel-austria.at/players/nefischer-jan",
-      "punkte": 7350,
-      "apnZ": 3.72,
-      "apnT": "3,720",
-      "mZ": 150,
-      "mT": "150",
-      "effZ": 74,
-      "effT": "74,00%",
-      "seitZ": 1753142400000,
-      "seitT": "22.07.2025",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 374,
+      "platz": 379,
       "name": "Christoph Kancz",
       "url": "https://padel-austria.at/players/kancz-christoph",
       "punkte": 7350,
@@ -6361,24 +6429,41 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 376,
-      "name": "Thomas Knapp",
-      "url": "https://padel-austria.at/players/knapp-thomas",
-      "punkte": 7340,
-      "apnZ": 6.258,
-      "apnT": "6,258",
-      "mZ": 518,
-      "mT": "518",
-      "effZ": 65.64,
-      "effT": "65,64%",
-      "seitZ": 1467417600000,
-      "seitT": "02.07.2016",
+      "platz": 379,
+      "name": "Anton Korobov",
+      "url": "https://padel-austria.at/players/korobov-anton",
+      "punkte": 7350,
+      "apnZ": 2.084,
+      "apnT": "2,084",
+      "mZ": 324,
+      "mT": "324",
+      "effZ": 56.17,
+      "effT": "56,17%",
+      "seitZ": 1746403200000,
+      "seitT": "05.05.2025",
       "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/23/large_knapp-thomas.jpg",
+      "bild": "https://padel-austria.at/uploads/player/image/16575/large_IMG_3050.jpg",
+      "flag": "https://flagcdn.com/w40/ua.png"
+    },
+    {
+      "platz": 379,
+      "name": "Jan Nefischer",
+      "url": "https://padel-austria.at/players/nefischer-jan",
+      "punkte": 7350,
+      "apnZ": 3.72,
+      "apnT": "3,720",
+      "mZ": 150,
+      "mT": "150",
+      "effZ": 74,
+      "effT": "74,00%",
+      "seitZ": 1753142400000,
+      "seitT": "22.07.2025",
+      "seitV2": true,
+      "bild": "",
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 376,
+      "platz": 382,
       "name": "Alejandro Salanova",
       "url": "https://padel-austria.at/players/salanova-alejandro",
       "punkte": 7340,
@@ -6395,24 +6480,7 @@
       "flag": "https://flagcdn.com/w40/es.png"
     },
     {
-      "platz": 376,
-      "name": "Alex Mixich",
-      "url": "https://padel-austria.at/players/mixich-alex",
-      "punkte": 7340,
-      "apnZ": 3.747,
-      "apnT": "3,747",
-      "mZ": 181,
-      "mT": "181",
-      "effZ": 61.88,
-      "effT": "61,88%",
-      "seitZ": 1698105600000,
-      "seitT": "24.10.2023",
-      "seitV2": true,
-      "bild": "https://padel-austria.at/uploads/player/image/8704/large_IMG-20240517-WA0009_2_.jpg",
-      "flag": "https://flagcdn.com/w40/ro.png"
-    },
-    {
-      "platz": 376,
+      "platz": 382,
       "name": "Karim Örban-Jehia",
       "url": "https://padel-austria.at/players/oerban-jehia-karim",
       "punkte": 7340,
@@ -6429,7 +6497,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 380,
+      "platz": 382,
+      "name": "Alex Mixich",
+      "url": "https://padel-austria.at/players/mixich-alex",
+      "punkte": 7340,
+      "apnZ": 3.747,
+      "apnT": "3,747",
+      "mZ": 181,
+      "mT": "181",
+      "effZ": 61.88,
+      "effT": "61,88%",
+      "seitZ": 1698105600000,
+      "seitT": "24.10.2023",
+      "seitV2": true,
+      "bild": "https://padel-austria.at/uploads/player/image/8704/large_IMG-20240517-WA0009_2_.jpg",
+      "flag": "https://flagcdn.com/w40/ro.png"
+    },
+    {
+      "platz": 385,
       "name": "Stefan Singer",
       "url": "https://padel-austria.at/players/singer-stefan",
       "punkte": 7335,
@@ -6446,7 +6531,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 381,
+      "platz": 386,
       "name": "Patrick Krammer",
       "url": "https://padel-austria.at/players/krammer-patrick",
       "punkte": 7330,
@@ -6463,24 +6548,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 382,
-      "name": "Andreas Glaser",
-      "url": "https://padel-austria.at/players/glaser-andreas",
-      "punkte": 7310,
-      "apnZ": 3.064,
-      "apnT": "3,064",
-      "mZ": 134,
-      "mT": "134",
-      "effZ": 59.7,
-      "effT": "59,70%",
-      "seitZ": 1761350400000,
-      "seitT": "25.10.2025",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 382,
+      "platz": 387,
       "name": "Alexander Mauerhofer",
       "url": "https://padel-austria.at/players/mauerhofer-alexander",
       "punkte": 7310,
@@ -6497,7 +6565,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 384,
+      "platz": 387,
+      "name": "Andreas Glaser",
+      "url": "https://padel-austria.at/players/glaser-andreas",
+      "punkte": 7310,
+      "apnZ": 3.064,
+      "apnT": "3,064",
+      "mZ": 134,
+      "mT": "134",
+      "effZ": 59.7,
+      "effT": "59,70%",
+      "seitZ": 1761350400000,
+      "seitT": "25.10.2025",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 389,
       "name": "Delio Schögl",
       "url": "https://padel-austria.at/players/schoegl-delio",
       "punkte": 7300,
@@ -6514,24 +6599,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 385,
-      "name": "Felix Feistritzer",
-      "url": "https://padel-austria.at/players/feistritzer-felix",
-      "punkte": 7285,
-      "apnZ": 2.886,
-      "apnT": "2,886",
-      "mZ": 69,
-      "mT": "69",
-      "effZ": 65.22,
-      "effT": "65,22%",
-      "seitZ": 1760745600000,
-      "seitT": "18.10.2025",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 385,
+      "platz": 390,
       "name": "Klaus Makovec",
       "url": "https://padel-austria.at/players/makovec-klaus",
       "punkte": 7285,
@@ -6548,7 +6616,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 387,
+      "platz": 390,
+      "name": "Felix Feistritzer",
+      "url": "https://padel-austria.at/players/feistritzer-felix",
+      "punkte": 7285,
+      "apnZ": 2.886,
+      "apnT": "2,886",
+      "mZ": 69,
+      "mT": "69",
+      "effZ": 65.22,
+      "effT": "65,22%",
+      "seitZ": 1760745600000,
+      "seitT": "18.10.2025",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/at.png"
+    },
+    {
+      "platz": 392,
       "name": "Peter Burghauser",
       "url": "https://padel-austria.at/players/burghauser-peter",
       "punkte": 7280,
@@ -6565,41 +6650,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 387,
-      "name": "Timo Klösch",
-      "url": "https://padel-austria.at/players/kloesch-timo",
-      "punkte": 7280,
-      "apnZ": 3.381,
-      "apnT": "3,381",
-      "mZ": 74,
-      "mT": "74",
-      "effZ": 70.27,
-      "effT": "70,27%",
-      "seitZ": 1774742400000,
-      "seitT": "29.03.2026",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 387,
-      "name": "Sandro Keckel",
-      "url": "https://padel-austria.at/players/keckel-sandro",
-      "punkte": 7280,
-      "apnZ": 2.534,
-      "apnT": "2,534",
-      "mZ": 298,
-      "mT": "298",
-      "effZ": 60.4,
-      "effT": "60,40%",
-      "seitZ": 1765584000000,
-      "seitT": "13.12.2025",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
-    },
-    {
-      "platz": 390,
+      "platz": 393,
       "name": "Peter Kellner",
       "url": "https://padel-austria.at/players/kellner-peter",
       "punkte": 7270,
@@ -6616,24 +6667,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 391,
-      "name": "Juri Maelson",
-      "url": "https://padel-austria.at/players/maelson-juri",
-      "punkte": 7250,
-      "apnZ": 4.32,
-      "apnT": "4,320",
-      "mZ": 64,
-      "mT": "64",
-      "effZ": 68.75,
-      "effT": "68,75%",
-      "seitZ": 1728691200000,
-      "seitT": "12.10.2024",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/ee.png"
-    },
-    {
-      "platz": 391,
+      "platz": 394,
       "name": "Finn Fellerer",
       "url": "https://padel-austria.at/players/fellerer-finn",
       "punkte": 7250,
@@ -6650,7 +6684,24 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 393,
+      "platz": 394,
+      "name": "Juri Maelson",
+      "url": "https://padel-austria.at/players/maelson-juri",
+      "punkte": 7250,
+      "apnZ": 4.32,
+      "apnT": "4,320",
+      "mZ": 64,
+      "mT": "64",
+      "effZ": 68.75,
+      "effT": "68,75%",
+      "seitZ": 1728691200000,
+      "seitT": "12.10.2024",
+      "seitV2": true,
+      "bild": "",
+      "flag": "https://flagcdn.com/w40/ee.png"
+    },
+    {
+      "platz": 396,
       "name": "Miguel Oboril",
       "url": "https://padel-austria.at/players/oboril-miguel",
       "punkte": 7240,
@@ -6667,24 +6718,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 393,
-      "name": "Jan Osiecki",
-      "url": "https://padel-austria.at/players/osiecki-jan",
-      "punkte": 7240,
-      "apnZ": 3.797,
-      "apnT": "3,797",
-      "mZ": 102,
-      "mT": "102",
-      "effZ": 69.61,
-      "effT": "69,61%",
-      "seitZ": 1767398400000,
-      "seitT": "03.01.2026",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/pl.png"
-    },
-    {
-      "platz": 393,
+      "platz": 396,
       "name": "Shu Wei Liu",
       "url": "https://padel-austria.at/players/liu-shu-wei",
       "punkte": 7240,
@@ -6701,24 +6735,7 @@
       "flag": "https://flagcdn.com/w40/at.png"
     },
     {
-      "platz": 396,
-      "name": "Moritz Weißmann",
-      "url": "https://padel-austria.at/players/weissmann-moritz",
-      "punkte": 7230,
-      "apnZ": 4.119,
-      "apnT": "4,119",
-      "mZ": 119,
-      "mT": "119",
-      "effZ": 61.34,
-      "effT": "61,34%",
-      "seitZ": 1743120000000,
-      "seitT": "28.03.2025",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/de.png"
-    },
-    {
-      "platz": 396,
+      "platz": 398,
       "name": "Stephan Amtmann",
       "url": "https://padel-austria.at/players/amtmann-stephan",
       "punkte": 7230,
@@ -6736,40 +6753,23 @@
     },
     {
       "platz": 398,
-      "name": "Philipp Friessnegger",
-      "url": "https://padel-austria.at/players/friessnegger-philipp-f36e8d35-2e16-4b96-802a-74536aa78056",
-      "punkte": 7205,
-      "apnZ": 3.101,
-      "apnT": "3,101",
-      "mZ": 97,
-      "mT": "97",
-      "effZ": 71.13,
-      "effT": "71,13%",
-      "seitZ": 1777852800000,
-      "seitT": "04.05.2026",
+      "name": "Moritz Weißmann",
+      "url": "https://padel-austria.at/players/weissmann-moritz",
+      "punkte": 7230,
+      "apnZ": 4.119,
+      "apnT": "4,119",
+      "mZ": 119,
+      "mT": "119",
+      "effZ": 61.34,
+      "effT": "61,34%",
+      "seitZ": 1743120000000,
+      "seitT": "28.03.2025",
       "seitV2": true,
       "bild": "",
-      "flag": "https://flagcdn.com/w40/at.png"
+      "flag": "https://flagcdn.com/w40/de.png"
     },
     {
-      "platz": 399,
-      "name": "Oleg Rashkovskyi",
-      "url": "https://padel-austria.at/players/rashkovskyi-oleg",
-      "punkte": 7200,
-      "apnZ": 2.067,
-      "apnT": "2,067",
-      "mZ": 57,
-      "mT": "57",
-      "effZ": 70.18,
-      "effT": "70,18%",
-      "seitZ": 1780099200000,
-      "seitT": "30.05.2026",
-      "seitV2": true,
-      "bild": "",
-      "flag": "https://flagcdn.com/w40/ua.png"
-    },
-    {
-      "platz": 399,
+      "platz": 400,
       "name": "Marcus Lenzinger",
       "url": "https://padel-austria.at/players/lenzinger-marcus",
       "punkte": 7200,
